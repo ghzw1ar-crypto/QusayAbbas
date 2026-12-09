@@ -1,1372 +1,1363 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl" class="scroll-smooth">
+<html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>النائب قصي عباس محمد حسين | المكتب الإعلامي الرسمي</title>
-    
-    <!-- Google Fonts: Cairo -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-    
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    
-    <!-- Tailwind Custom Configuration -->
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        cairo: ['Cairo', 'sans-serif'],
-                    },
-                    colors: {
-                        navy: {
-                            DEFAULT: '#0F2342',
-                            dark: '#091529',
-                            light: '#1A365D',
-                        },
-                        gold: {
-                            DEFAULT: '#C5A059',
-                            light: '#D9BA7C',
-                            dark: '#A6833E',
-                            pale: '#F9F5EB',
-                        },
-                        surface: '#F8F9FA',
-                    },
-                    boxShadow: {
-                        'executive': '0 10px 30px -10px rgba(15, 35, 66, 0.08)',
-                        'gold-glow': '0 8px 24px -6px rgba(197, 160, 89, 0.35)',
-                    }
-                }
-            }
-        }
-    </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الموقع الرسمي للنائب قصي عباس محمد حسين الشبكي | مجلس النواب العراقي</title>
+  <meta name="description" content="الموقع الرسمي للنائب قصي عباس محمد حسين (الشبكي) - عضو مجلس النواب العراقي عن محافظة نينوى وعضو لجنة النزاهة النيابية." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
 
-    <!-- Custom Styles for Geometric Patterns, Animations & Scrollbar -->
-    <style>
-        body {
-            font-family: 'Cairo', sans-serif;
-            background-color: #F8F9FA;
-            color: #1E293B;
-            overflow-x: hidden;
-        }
+  <style>
+    :root {
+      --emerald-950: #02261f;
+      --emerald-900: #033d31;
+      --emerald-800: #045443;
+      --emerald-700: #066e58;
+      --gold-500: #c8a253;
+      --gold-600: #b08b3e;
+      --gold-light: #f6eedb;
+      --bg-soft: #f4f7f6;
+      --surface: #ffffff;
+      --text-main: #162320;
+      --text-muted: #52635e;
+      --border: #dde6e3;
+      --shadow-sm: 0 4px 16px rgba(2, 38, 31, 0.06);
+      --shadow-md: 0 12px 32px rgba(2, 38, 31, 0.12);
+      --radius: 14px;
+    }
 
-        /* Subtle Iraqi/Architectural Geometric Lattice Pattern for Hero & Footer */
-        .bg-parliament-pattern {
-            background-color: #091529;
-            background-image: 
-                radial-gradient(circle at 20% 30%, rgba(197, 160, 89, 0.12) 0%, transparent 50%),
-                radial-gradient(circle at 80% 70%, rgba(26, 54, 93, 0.6) 0%, transparent 50%),
-                linear-gradient(135deg, #091529 0%, #0F2342 55%, #152D52 100%);
-            position: relative;
-        }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-        .lattice-overlay {
-            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg stroke='%23C5A059' stroke-opacity='0.09' stroke-width='1'%3E%3Cpath d='M30 0L60 30L30 60L0 30z'/%3E%3Cpath d='M30 10L50 30L30 50L10 30z'/%3E%3Ccircle cx='30' cy='30' r='3'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
-        }
+    html {
+      scroll-behavior: smooth;
+    }
 
-        /* Gold Hairline Gradient Divider */
-        .gold-divider {
-            height: 2px;
-            background: linear-gradient(90deg, transparent, #C5A059, transparent);
-        }
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: var(--bg-soft);
+      color: var(--text-main);
+      line-height: 1.75;
+      overflow-x: hidden;
+    }
 
-        /* Custom Radio Card Checked State */
-        .appeal-radio:checked + .appeal-card {
-            border-color: #C5A059;
-            background-color: #F9F5EB;
-            box-shadow: 0 4px 14px -4px rgba(197, 160, 89, 0.3);
-        }
-        .appeal-radio:checked + .appeal-card .radio-indicator {
-            border-color: #C5A059;
-            background-color: #C5A059;
-        }
-        .appeal-radio:checked + .appeal-card .radio-indicator::after {
-            content: '';
-            display: block;
-            width: 8px;
-            height: 8px;
-            border-radius: 9999px;
-            background-color: #FFFFFF;
-        }
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
 
-        /* Modal & Drawer Transitions */
-        .fade-in {
-            animation: fadeIn 0.25s ease-out forwards;
-        }
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(8px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-    </style>
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* الشريط الرسمي العلوي */
+    .top-bar {
+      background: var(--emerald-950);
+      color: #d6e4e0;
+      font-size: 0.85rem;
+      border-bottom: 1px solid rgba(200, 162, 83, 0.25);
+    }
+
+    .top-bar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 0;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .top-bar-badge {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 600;
+    }
+
+    .gold-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--gold-500);
+      display: inline-block;
+    }
+
+    /* القائمة الرئيسية */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 2px 12px rgba(2, 38, 31, 0.05);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-avatar {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: top center;
+      border: 2px solid var(--gold-500);
+      background: var(--emerald-900);
+    }
+
+    .brand-text h1 {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--emerald-900);
+      line-height: 1.3;
+    }
+
+    .brand-text span {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      display: block;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.94rem;
+      font-weight: 700;
+      color: var(--text-main);
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--emerald-700);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 22px;
+      border-radius: 10px;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.94rem;
+      cursor: pointer;
+      border: none;
+      transition: all 0.25s ease;
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold-500), var(--gold-600));
+      color: #fff;
+      box-shadow: 0 6px 18px rgba(200, 162, 83, 0.3);
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 22px rgba(200, 162, 83, 0.4);
+    }
+
+    .btn-outline-light {
+      background: rgba(255, 255, 255, 0.08);
+      color: #fff;
+      border: 1.5px solid rgba(255, 255, 255, 0.4);
+    }
+
+    .btn-outline-light:hover {
+      background: rgba(255, 255, 255, 0.16);
+      border-color: var(--gold-500);
+    }
+
+    .btn-emerald {
+      background: var(--emerald-800);
+      color: #fff;
+    }
+
+    .btn-emerald:hover {
+      background: var(--emerald-900);
+      transform: translateY(-2px);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+      padding: 7px 11px;
+      font-size: 1.25rem;
+      color: var(--emerald-900);
+      cursor: pointer;
+    }
+
+    /* الواجهة الرئيسية (Hero) */
+    .hero {
+      position: relative;
+      background: radial-gradient(circle at 20% 20%, #076b56 0%, var(--emerald-900) 55%, var(--emerald-950) 100%);
+      color: #fff;
+      padding: 40px 0 96px;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      opacity: 0.08;
+      background-image: radial-gradient(circle at 2px 2px, #c8a253 1px, transparent 0);
+      background-size: 28px 28px;
+      pointer-events: none;
+    }
+
+    .hero-wrapper {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    .hero-banner-card {
+      width: 100%;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1.5px solid rgba(200, 162, 83, 0.45);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+      background: var(--emerald-900);
+    }
+
+    .hero-banner-img {
+      width: 100%;
+      height: auto;
+      max-height: 520px;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .hero-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+      background: rgba(2, 38, 31, 0.55);
+      border: 1px solid rgba(200, 162, 83, 0.25);
+      border-radius: 16px;
+      padding: 24px 28px;
+      backdrop-filter: blur(8px);
+    }
+
+    .hero-text {
+      max-width: 700px;
+    }
+
+    .hero-pill {
+      display: inline-block;
+      padding: 5px 14px;
+      border-radius: 999px;
+      background: rgba(200, 162, 83, 0.18);
+      border: 1px solid rgba(200, 162, 83, 0.5);
+      color: #f4d898;
+      font-size: 0.84rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .hero-text h2 {
+      font-size: 1.75rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+      line-height: 1.35;
+    }
+
+    .hero-text p {
+      color: #dce8e4;
+      font-size: 1rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    /* شريط الإحصائيات */
+    .stats-section {
+      margin-top: -54px;
+      position: relative;
+      z-index: 10;
+      margin-bottom: 64px;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      background: var(--surface);
+      padding: 26px;
+      border-radius: 18px;
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--border);
+    }
+
+    .stat-card {
+      text-align: center;
+      padding: 12px 10px;
+      border-left: 1px solid var(--border);
+    }
+
+    .stat-card:last-child {
+      border-left: none;
+    }
+
+    .stat-value {
+      font-size: 1.65rem;
+      font-weight: 800;
+      color: var(--emerald-800);
+      margin-bottom: 4px;
+    }
+
+    .stat-label {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    /* الأقسام العامة */
+    section.block {
+      padding: 64px 0;
+    }
+
+    .section-head {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 42px;
+    }
+
+    .section-tag {
+      display: inline-block;
+      color: var(--gold-600);
+      font-weight: 800;
+      font-size: 0.88rem;
+      margin-bottom: 6px;
+      letter-spacing: 0.5px;
+    }
+
+    .section-head h3 {
+      font-size: 1.9rem;
+      font-weight: 800;
+      color: var(--emerald-900);
+      margin-bottom: 10px;
+    }
+
+    .section-head p {
+      color: var(--text-muted);
+      font-size: 0.98rem;
+    }
+
+    /* السيرة الذاتية */
+    .bio-grid {
+      display: grid;
+      grid-template-columns: 360px 1fr;
+      gap: 36px;
+      align-items: start;
+    }
+
+    .portrait-card {
+      background: var(--surface);
+      padding: 14px;
+      border-radius: 18px;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--border);
+    }
+
+    .portrait-frame {
+      border-radius: 14px;
+      overflow: hidden;
+      border: 2px solid var(--gold-500);
+      background: var(--emerald-900);
+    }
+
+    .portrait-frame img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      object-position: top center;
+    }
+
+    .portrait-caption {
+      text-align: center;
+      padding: 14px 8px 4px;
+    }
+
+    .portrait-caption h4 {
+      color: var(--emerald-900);
+      font-weight: 800;
+      font-size: 1.1rem;
+    }
+
+    .portrait-caption span {
+      color: var(--gold-600);
+      font-size: 0.88rem;
+      font-weight: 700;
+    }
+
+    .bio-card {
+      background: var(--surface);
+      padding: 32px;
+      border-radius: 18px;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--border);
+    }
+
+    .bio-quote {
+      background: var(--gold-light);
+      border-right: 4px solid var(--gold-500);
+      padding: 16px 20px;
+      border-radius: 10px;
+      margin-bottom: 24px;
+      color: #3a311e;
+      font-weight: 600;
+      font-size: 0.98rem;
+    }
+
+    .info-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .info-table tr {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .info-table tr:last-child {
+      border-bottom: none;
+    }
+
+    .info-table th,
+    .info-table td {
+      padding: 12px 10px;
+      text-align: right;
+      font-size: 0.95rem;
+    }
+
+    .info-table th {
+      width: 36%;
+      color: var(--emerald-900);
+      font-weight: 800;
+    }
+
+    .info-table td {
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    /* الدور الرقابي والتشريعي */
+    .tabs-bar {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 28px;
+      flex-wrap: wrap;
+    }
+
+    .tab-btn {
+      padding: 12px 24px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 0.96rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .tab-btn.active {
+      background: var(--emerald-800);
+      color: #fff;
+      border-color: var(--emerald-800);
+      box-shadow: 0 8px 20px rgba(4, 84, 67, 0.22);
+    }
+
+    .tab-panel {
+      display: none;
+    }
+
+    .tab-panel.active {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 20px;
+    }
+
+    .role-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--gold-500);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .role-card .badge-status {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      background: #e6f4f0;
+      color: var(--emerald-800);
+      margin-bottom: 12px;
+    }
+
+    .role-card h4 {
+      font-size: 1.12rem;
+      color: var(--emerald-900);
+      margin-bottom: 8px;
+      font-weight: 800;
+    }
+
+    .role-card p {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+    }
+
+    /* سجل المنجزات */
+    .filter-bar {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 30px;
+    }
+
+    .filter-btn {
+      padding: 8px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+      background: var(--emerald-800);
+      color: #fff;
+      border-color: var(--emerald-800);
+    }
+
+    .achievements-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
+      gap: 22px;
+    }
+
+    .ach-card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: transform 0.2s ease;
+    }
+
+    .ach-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .ach-cat {
+      font-size: 0.8rem;
+      font-weight: 800;
+      color: var(--gold-600);
+    }
+
+    .ach-card h4 {
+      font-size: 1.08rem;
+      color: var(--emerald-900);
+      font-weight: 800;
+    }
+
+    .ach-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      flex: 1;
+    }
+
+    .ach-meta {
+      font-size: 0.82rem;
+      color: var(--emerald-700);
+      font-weight: 700;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+    }
+
+    /* بوابة المناشدات */
+    .appeals-section {
+      background: linear-gradient(180deg, #edf4f2 0%, #f4f7f6 100%);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .appeals-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.35fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .appeals-info {
+      background: var(--emerald-900);
+      color: #fff;
+      padding: 32px;
+      border-radius: 18px;
+      border: 1px solid rgba(200, 162, 83, 0.35);
+      box-shadow: var(--shadow-md);
+    }
+
+    .appeals-info h4 {
+      font-size: 1.35rem;
+      margin-bottom: 12px;
+      color: #f4d898;
+    }
+
+    .appeals-info p {
+      color: #dce8e4;
+      font-size: 0.95rem;
+      margin-bottom: 20px;
+    }
+
+    .appeals-steps {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .appeals-steps li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 0.92rem;
+      color: #e9f2ef;
+    }
+
+    .step-num {
+      width: 28px;
+      height: 28px;
+      min-width: 28px;
+      border-radius: 50%;
+      background: var(--gold-500);
+      color: var(--emerald-950);
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.85rem;
+    }
+
+    .appeals-form-card {
+      background: var(--surface);
+      padding: 32px;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .form-group.full {
+      grid-column: 1 / -1;
+    }
+
+    .form-group label {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--emerald-900);
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      font-family: inherit;
+      font-size: 0.94rem;
+      color: var(--text-main);
+      background: #fcfdfd;
+      transition: border-color 0.2s;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--emerald-700);
+      background: #fff;
+    }
+
+    .form-group textarea {
+      min-height: 115px;
+      resize: vertical;
+    }
+
+    .submit-btn {
+      width: 100%;
+      margin-top: 10px;
+      padding: 14px;
+      font-size: 1rem;
+    }
+
+    .tracking-box {
+      display: none;
+      margin-top: 18px;
+      padding: 16px;
+      border-radius: 12px;
+      background: #e6f5ef;
+      border: 1px solid #9ad3be;
+      color: var(--emerald-900);
+      font-size: 0.92rem;
+    }
+
+    .tracking-box strong {
+      font-size: 1.02rem;
+      color: var(--emerald-800);
+    }
+
+    /* التواصل والتذييل */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .contact-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .contact-card h4 {
+      color: var(--emerald-900);
+      margin-bottom: 8px;
+      font-weight: 800;
+    }
+
+    .contact-card p {
+      color: var(--text-muted);
+      font-size: 0.93rem;
+    }
+
+    footer {
+      background: var(--emerald-950);
+      color: #c8d8d3;
+      padding: 36px 0 24px;
+      border-top: 3px solid var(--gold-500);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .footer-brand img {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: top center;
+      border: 1.5px solid var(--gold-500);
+    }
+
+    .footer-brand h4 {
+      color: #fff;
+      font-size: 1rem;
+    }
+
+    .footer-brand span {
+      font-size: 0.82rem;
+      color: #a4bab4;
+    }
+
+    .footer-bottom {
+      text-align: center;
+      padding-top: 18px;
+      font-size: 0.84rem;
+      color: #93aba4;
+    }
+
+    /* التجاوب مع الهواتف */
+    @media (max-width: 960px) {
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .stat-card {
+        border-left: none;
+        border-bottom: 1px solid var(--border);
+      }
+      .bio-grid,
+      .appeals-layout,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .portrait-card {
+        max-width: 380px;
+        margin: 0 auto;
+      }
+    }
+
+    @media (max-width: 780px) {
+      .nav-links,
+      .nav-cta-desktop {
+        display: none;
+      }
+      .menu-toggle {
+        display: block;
+      }
+      .nav-links.open {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 76px;
+        right: 0;
+        left: 0;
+        background: #fff;
+        padding: 18px 20px;
+        gap: 14px;
+        border-bottom: 1px solid var(--border);
+        box-shadow: var(--shadow-md);
+      }
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero-text h2 {
+        font-size: 1.4rem;
+      }
+      .hero-content {
+        padding: 20px;
+      }
+    }
+  </style>
 </head>
-<body class="antialiased selection:bg-gold/30 selection:text-navy">
-
-    <!-- =================================================================== -->
-    <!-- 1. STICKY TOP NAVIGATION BAR                                        -->
-    <!-- =================================================================== -->
-    <header id="navbar" class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80 transition-all duration-300">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center justify-between h-20">
-                
-                <!-- Brand Emblem & Title -->
-                <a href="#home" class="flex items-center gap-3 group focus:outline-none">
-                    <div class="w-11 h-11 rounded-xl bg-navy flex items-center justify-center border border-gold/40 shadow-sm group-hover:border-gold transition-colors">
-                        <!-- Parliamentary Scales / Emblem SVG -->
-                        <svg class="w-6 h-6 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M12 3v18"/>
-                            <path d="M5 7h14"/>
-                            <path d="M3 14l2-7 2 7a2 2 0 0 1-4 0Z"/>
-                            <path d="M17 14l2-7 2 7a2 2 0 0 1-4 0Z"/>
-                            <path d="M8 21h8"/>
-                        </svg>
-                    </div>
-                    <div class="flex flex-col">
-                        <span class="text-xs font-semibold text-gold-dark tracking-wide">المكتب الإعلامي الرسمي</span>
-                        <span class="text-sm sm:text-base font-extrabold text-navy leading-tight">النائب قصي عباس محمد حسين</span>
-                    </div>
-                </a>
-
-                <!-- Desktop Navigation Links -->
-                <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-600">
-                    <a href="#home" class="hover:text-navy transition-colors py-1">الرئيسية</a>
-                    <a href="#biography" class="hover:text-navy transition-colors py-1">السيرة الذاتية</a>
-                    <a href="#roles" class="hover:text-navy transition-colors py-1">الدور الرقابي والتشريعي</a>
-                    <a href="#achievements" class="hover:text-navy transition-colors py-1">الإنجازات</a>
-                    <a href="#appeals" class="hover:text-navy transition-colors py-1">بوابة المناشدات</a>
-                    <a href="#contact" class="hover:text-navy transition-colors py-1">تواصل معنا</a>
-                </nav>
-
-                <!-- Desktop CTA & Mobile Menu Toggle -->
-                <div class="flex items-center gap-3">
-                    <a href="#appeals" class="hidden sm:inline-flex items-center gap-2 bg-gold hover:bg-gold-dark text-navy-dark font-bold text-sm px-5 py-2.5 rounded-xl shadow-gold-glow transition-all duration-200 hover:-translate-y-0.5">
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/>
-                        </svg>
-                        <span>تقديم مناشدة</span>
-                    </a>
-
-                    <!-- Mobile Hamburger Button -->
-                    <button id="mobile-menu-btn" type="button" aria-label="فتح القائمة" class="lg:hidden p-2.5 rounded-xl text-navy bg-slate-100 hover:bg-slate-200 transition-colors">
-                        <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
-                        </svg>
-                        <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
-                        </svg>
-                    </button>
-                </div>
-            </div>
-        </div>
-
-        <!-- Mobile Navigation Drawer -->
-        <div id="mobile-drawer" class="hidden lg:hidden bg-white border-t border-slate-200 shadow-xl">
-            <div class="px-4 py-5 space-y-2">
-                <a href="#home" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-bold text-navy hover:bg-gold-pale transition-colors">الرئيسية</a>
-                <a href="#biography" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-bold text-slate-700 hover:bg-gold-pale hover:text-navy transition-colors">السيرة الذاتية</a>
-                <a href="#roles" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-bold text-slate-700 hover:bg-gold-pale hover:text-navy transition-colors">الدور الرقابي والتشريعي</a>
-                <a href="#achievements" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-bold text-slate-700 hover:bg-gold-pale hover:text-navy transition-colors">الإنجازات</a>
-                <a href="#appeals" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-bold text-slate-700 hover:bg-gold-pale hover:text-navy transition-colors">بوابة المناشدات</a>
-                <a href="#contact" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-bold text-slate-700 hover:bg-gold-pale hover:text-navy transition-colors">تواصل معنا</a>
-                <div class="pt-3 border-t border-slate-100">
-                    <a href="#appeals" class="mobile-nav-link flex items-center justify-center gap-2 w-full bg-gold hover:bg-gold-dark text-navy-dark font-bold py-3.5 rounded-xl shadow-md transition-colors">
-                        <span>تقديم مناشدة أو بلاغ للمكتب</span>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <!-- =================================================================== -->
-    <!-- 2. HERO SECTION                                                     -->
-    <!-- =================================================================== -->
-    <section id="home" class="bg-parliament-pattern text-white relative overflow-hidden pt-12 pb-28 sm:pt-16 sm:pb-32 lg:pt-20 lg:pb-36">
-        <!-- Geometric Pattern Overlay -->
-        <div class="lattice-overlay absolute inset-0 pointer-events-none"></div>
-
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-                
-                <!-- Right Side (Text Content in RTL) -->
-                <div class="lg:col-span-7 text-center lg:text-right space-y-6">
-                    <!-- Top Pill Badge -->
-                    <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-white/10 border border-gold/40 backdrop-blur-sm text-xs sm:text-sm font-semibold text-gold-light">
-                        <span class="w-2 h-2 rounded-full bg-gold animate-pulse"></span>
-                        <span>مجلس النواب العراقي &nbsp;|&nbsp; عضو لجنة النزاهة النيابية</span>
-                    </div>
-
-                    <!-- Main Heading -->
-                    <h1 class="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-black tracking-tight text-white leading-tight">
-                        النائب <span class="text-gold-light">قصي عباس</span> محمد حسين
-                    </h1>
-
-                    <!-- Subtitle -->
-                    <p class="text-lg sm:text-xl font-bold text-slate-200 leading-relaxed">
-                        عضو مجلس النواب العراقي عن محافظة نينوى — ممثل المكون الشبكي
-                    </p>
-
-                    <!-- Lead Statement -->
-                    <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl mx-auto lg:mx-0 font-normal">
-                        تمثيلٌ نيابي متواصل منذ عام 2018، وعملٌ رقابي وميداني لحماية المال العام، وإنصاف المواطنين، وخدمة أبناء نينوى وسهلها.
-                    </p>
-
-                    <!-- CTA Buttons -->
-                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-3">
-                        <a href="#appeals" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-gold hover:bg-gold-light text-navy-dark font-extrabold px-7 py-4 rounded-xl shadow-gold-glow transition-all duration-200 hover:-translate-y-0.5 text-base">
-                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
-                            </svg>
-                            <span>تقديم مناشدة أو بلاغ للمكتب</span>
-                        </a>
-                        <a href="#biography" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-white/5 hover:bg-white/15 text-white border border-white/25 hover:border-gold/60 font-bold px-7 py-4 rounded-xl backdrop-blur-sm transition-all duration-200 text-base">
-                            <span>استعراض المسيرة والمنجزات</span>
-                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
-                            </svg>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Left Side (Official Portrait Frame with Live Demo Uploader) -->
-                <div class="lg:col-span-5 flex justify-center">
-                    <div class="relative w-full max-w-sm">
-                        <!-- Decorative Gold Corner Accents -->
-                        <div class="absolute -top-3 -right-3 w-12 h-12 border-t-2 border-r-2 border-gold rounded-tr-2xl pointer-events-none"></div>
-                        <div class="absolute -bottom-3 -left-3 w-12 h-12 border-b-2 border-l-2 border-gold rounded-bl-2xl pointer-events-none"></div>
-
-                        <!-- Portrait Card Container -->
-                        <div class="relative rounded-2xl overflow-hidden bg-gradient-to-b from-navy-light/90 to-navy-dark border border-gold/30 shadow-2xl aspect-[4/5] flex flex-col items-center justify-center p-6 text-center group">
-                            
-                            <!-- Uploaded Image Element (Hidden until user uploads a photo) -->
-                            <img id="mp-portrait-img" src="" alt="الصورة الرسمية للنائب قصي عباس محمد حسين" class="hidden absolute inset-0 w-full h-full object-cover object-top z-10">
-
-                            <!-- Elegant Formal Silhouette / Emblem Placeholder -->
-                            <div id="mp-portrait-placeholder" class="flex flex-col items-center justify-center space-y-5 z-0">
-                                <div class="w-28 h-28 rounded-full bg-navy/80 border-2 border-gold/40 flex items-center justify-center shadow-inner">
-                                    <svg class="w-16 h-16 text-gold/70" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z"/>
-                                    </svg>
-                                </div>
-                                <div class="space-y-1.5">
-                                    <p class="text-gold-light font-bold text-lg">الصورة الرسمية للنائب</p>
-                                    <p class="text-xs text-slate-400 max-w-[220px] leading-relaxed">
-                                        إطار مخصّص للصورة البرلمانية الرسمية بدقة عالية
-                                    </p>
-                                </div>
-                            </div>
-
-                            <!-- Bottom Gradient Overlay & Nameplate -->
-                            <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-navy-dark via-navy-dark/80 to-transparent pt-12 pb-4 px-4 z-20 flex flex-col items-center gap-2.5">
-                                <div class="text-center">
-                                    <p class="text-sm font-extrabold text-white">النائب قصي عباس محمد حسين</p>
-                                    <p class="text-[11px] text-gold-light font-medium">محافظة نينوى — مجلس النواب العراقي</p>
-                                </div>
-
-                                <!-- Discreet Live Demo Photo Uploader -->
-                                <label for="portrait-upload-input" class="cursor-pointer inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/10 hover:bg-gold hover:text-navy-dark border border-white/20 hover:border-gold text-[11px] font-semibold text-slate-200 transition-all backdrop-blur-md">
-                                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/>
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/>
-                                    </svg>
-                                    <span id="upload-btn-text">إضافة صورة رسمية للمعاينة</span>
-                                </label>
-                                <input id="portrait-upload-input" type="file" accept="image/*" class="hidden">
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- =================================================================== -->
-    <!-- 3. KEY METRICS STRIP (Overlapping Hero Bottom)                      -->
-    <!-- =================================================================== -->
-    <section class="relative z-20 -mt-16 sm:-mt-20 px-4 sm:px-6 lg:px-8">
-        <div class="max-w-7xl mx-auto">
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
-                
-                <!-- Metric 1 -->
-                <div class="bg-white rounded-2xl p-6 shadow-executive border border-slate-100 border-t-4 border-t-gold hover:-translate-y-1 transition-transform duration-300">
-                    <div class="flex items-center justify-between mb-2">
-                        <span class="text-3xl font-black text-navy" dir="ltr">+<span class="counter" data-target="11356">11,356</span></span>
-                        <div class="w-10 h-10 rounded-xl bg-gold-pale text-gold-dark flex items-center justify-center">
-                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/>
-                            </svg>
-                        </div>
-                    </div>
-                    <p class="text-sm font-semibold text-slate-600 leading-snug">صوتاً انتخابياً من ثقة أهالي نينوى</p>
-                </div>
-
-                <!-- Metric 2 -->
-                <div class="bg-white rounded-2xl p-6 shadow-executive border border-slate-100 border-t-4 border-t-navy hover:-translate-y-1 transition-transform duration-300">
-                    <div class="flex items-center justify-between mb-2">
-                        <span class="text-2xl sm:text-3xl font-black text-navy">منذ 2018</span>
-                        <div class="w-10 h-10 rounded-xl bg-navy/5 text-navy flex items-center justify-center">
-                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
-                            </svg>
-                        </div>
-                    </div>
-                    <p class="text-sm font-semibold text-slate-600 leading-snug">عمل نيابي وميداني متواصل تحت قبة البرلمان</p>
-                </div>
-
-                <!-- Metric 3 -->
-                <div class="bg-white rounded-2xl p-6 shadow-executive border border-slate-100 border-t-4 border-t-gold hover:-translate-y-1 transition-transform duration-300">
-                    <div class="flex items-center justify-between mb-2">
-                        <span class="text-2xl sm:text-3xl font-black text-navy">لجنة النزاهة</span>
-                        <div class="w-10 h-10 rounded-xl bg-gold-pale text-gold-dark flex items-center justify-center">
-                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
-                            </svg>
-                        </div>
-                    </div>
-                    <p class="text-sm font-semibold text-slate-600 leading-snug">دور رقابي فعّال في حماية المال العام ومتابعة الدوائر</p>
-                </div>
-
-                <!-- Metric 4 -->
-                <div class="bg-white rounded-2xl p-6 shadow-executive border border-slate-100 border-t-4 border-t-navy hover:-translate-y-1 transition-transform duration-300">
-                    <div class="flex items-center justify-between mb-2">
-                        <span class="text-2xl font-black text-navy">تشريعات محورية</span>
-                        <div class="w-10 h-10 rounded-xl bg-navy/5 text-navy flex items-center justify-center">
-                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
-                            </svg>
-                        </div>
-                    </div>
-                    <p class="text-sm font-semibold text-slate-600 leading-snug">مساهمة موثّقة في قوانين إنصاف الشهداء والضحايا</p>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- =================================================================== -->
-    <!-- 4. BIOGRAPHY & OFFICIAL PROFILE SECTION                             -->
-    <!-- =================================================================== -->
-    <section id="biography" class="py-20 sm:py-24 px-4 sm:px-6 lg:px-8">
-        <div class="max-w-7xl mx-auto">
-            
-            <!-- Section Header -->
-            <div class="text-center max-w-3xl mx-auto mb-14 space-y-3">
-                <span class="inline-block text-xs font-extrabold tracking-wider text-gold-dark uppercase bg-gold-pale px-3.5 py-1.5 rounded-full border border-gold/25">البطاقة الرسمية والمسيرة</span>
-                <h2 class="text-3xl sm:text-4xl font-black text-navy">السيرة الذاتية والمسار البرلماني</h2>
-                <div class="gold-divider w-24 mx-auto my-3"></div>
-                <p class="text-slate-600 text-base sm:text-lg leading-relaxed pt-2">
-                    سياسي وبرلماني عراقي من أبناء محافظة نينوى (مواليد 1966)، حاصل على شهادة البكالوريوس. يمثّل المكون الشبكي وأهالي محافظة نينوى في مجلس النواب العراقي منذ عام 2018، حائزاً على ثقة جماهيرية متصاعدة بلغت 11,356 صوتاً. انتقل في عمله البرلماني من الدفاع التشريعي عن حقوق الضحايا في لجنة الشهداء، إلى ممارسة الدور الرقابي المباشر بصفته عضواً في لجنة النزاهة النيابية.
-                </p>
-            </div>
-
-            <!-- Two-Column Layout -->
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-                
-                <!-- Right Column: Official Info Card -->
-                <div class="lg:col-span-5 bg-white rounded-2xl shadow-executive border border-slate-200/80 overflow-hidden">
-                    <div class="bg-navy px-6 py-5 flex items-center justify-between border-b border-gold/30">
-                        <h3 class="text-lg font-extrabold text-white flex items-center gap-2.5">
-                            <span class="w-2.5 h-2.5 rounded-full bg-gold"></span>
-                            البطاقة التعريفية الرسمية
-                        </h3>
-                        <span class="text-xs font-semibold text-gold-light bg-white/10 px-2.5 py-1 rounded-md">بيانات موثّقة</span>
-                    </div>
-                    <div class="divide-y divide-slate-100 px-6 py-2">
-                        <div class="py-3.5 flex justify-between items-center gap-4">
-                            <span class="text-sm font-semibold text-slate-500">الاسم الكامل</span>
-                            <span class="text-sm font-bold text-navy text-left">قصي عباس محمد حسين</span>
-                        </div>
-                        <div class="py-3.5 flex justify-between items-center gap-4">
-                            <span class="text-sm font-semibold text-slate-500">المحافظة</span>
-                            <span class="text-sm font-bold text-navy text-left">نينوى</span>
-                        </div>
-                        <div class="py-3.5 flex justify-between items-center gap-4">
-                            <span class="text-sm font-semibold text-slate-500">تاريخ الولادة</span>
-                            <span class="text-sm font-bold text-navy text-left">1966</span>
-                        </div>
-                        <div class="py-3.5 flex justify-between items-center gap-4">
-                            <span class="text-sm font-semibold text-slate-500">التحصيل العلمي</span>
-                            <span class="text-sm font-bold text-navy text-left">شهادة البكالوريوس</span>
-                        </div>
-                        <div class="py-3.5 flex justify-between items-center gap-4">
-                            <span class="text-sm font-semibold text-slate-500">العضوية النيابية الحالية</span>
-                            <span class="text-sm font-extrabold text-gold-dark bg-gold-pale px-2.5 py-1 rounded-lg text-left">عضو لجنة النزاهة النيابية</span>
-                        </div>
-                        <div class="py-3.5 flex justify-between items-center gap-4">
-                            <span class="text-sm font-semibold text-slate-500">العضوية النيابية السابقة</span>
-                            <span class="text-sm font-bold text-navy text-left">عضو لجنة الشهداء والضحايا (الدورة الرابعة 2018)</span>
-                        </div>
-                        <div class="py-3.5 flex justify-between items-center gap-4">
-                            <span class="text-sm font-semibold text-slate-500">التمثيل والانتماء</span>
-                            <span class="text-sm font-bold text-navy text-left">المكون الشبكي </span>
-                        </div>
-                        <div class="py-3.5 flex justify-between items-center gap-4">
-                            <span class="text-sm font-semibold text-slate-500">الرصيد الانتخابي</span>
-                            <span class="text-sm font-extrabold text-navy text-left">11,356 صوتاً</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Left Column: Vertical Parliamentary Timeline -->
-                <div class="lg:col-span-7 bg-white rounded-2xl p-6 sm:p-8 shadow-executive border border-slate-200/80">
-                    <h3 class="text-xl font-extrabold text-navy mb-8 flex items-center gap-2.5">
-                        <svg class="w-6 h-6 text-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
-                        </svg>
-                        المسار البرلماني
-                    </h3>
-
-                    <div class="relative border-r-2 border-gold/40 pr-7 space-y-10 mr-3">
-                        
-                        <!-- Timeline Item 1 -->
-                        <div class="relative">
-                            <span class="absolute -right-[37px] top-1 w-4 h-4 rounded-full bg-navy border-4 border-gold-pale ring-2 ring-gold"></span>
-                            <span class="inline-block text-xs font-extrabold text-gold-dark bg-gold-pale px-3 py-1 rounded-full mb-2">2018</span>
-                            <h4 class="text-lg font-extrabold text-navy mb-1.5">بداية التمثيل النيابي</h4>
-                            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
-                                الفوز بمقعد محافظة نينوى في الدورة البرلمانية الرابعة ممثلاً عن المكون الشبكي، والانضمام إلى لجنة الشهداء والضحايا للدفاع عن حقوق المتضررين.
-                            </p>
-                        </div>
-
-                        <!-- Timeline Item 2 -->
-                        <div class="relative">
-                            <span class="absolute -right-[37px] top-1 w-4 h-4 rounded-full bg-navy border-4 border-gold-pale ring-2 ring-gold"></span>
-                            <span class="inline-block text-xs font-extrabold text-gold-dark bg-gold-pale px-3 py-1 rounded-full mb-2">2018 – 2021</span>
-                            <h4 class="text-lg font-extrabold text-navy mb-1.5">الدور التشريعي والإنصاف</h4>
-                            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
-                                المشاركة الفاعلة في القراءات والمصادقة على قوانين مفصلية ذات بُعد إنساني ووطني، أبرزها قانون الناجيات الأيزيديات وقانون حقوق شهداء جريمة سبايكر.
-                            </p>
-                        </div>
-
-                        <!-- Timeline Item 3 -->
-                        <div class="relative">
-                            <span class="absolute -right-[37px] top-1 w-4 h-4 rounded-full bg-gold border-4 border-white ring-2 ring-navy"></span>
-                            <span class="inline-block text-xs font-extrabold text-white bg-navy px-3 py-1 rounded-full mb-2">المرحلة الحالية</span>
-                            <h4 class="text-lg font-extrabold text-navy mb-1.5">لجنة النزاهة النيابية</h4>
-                            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
-                                تجديد الثقة الجماهيرية برصيد 11,356 صوتاً، وممارسة الدور الرقابي المباشر في لجنة النزاهة النيابية لمتابعة أداء الدوائر الخدمية، تدقيق المشاريع، وحماية المال العام.
-                            </p>
-                        </div>
-
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- =================================================================== -->
-    <!-- 5. OVERSIGHT & LEGISLATIVE ROLE SECTION                             -->
-    <!-- =================================================================== -->
-    <section id="roles" class="py-20 sm:py-24 bg-white border-y border-slate-200/70 px-4 sm:px-6 lg:px-8">
-        <div class="max-w-7xl mx-auto">
-            
-            <!-- Section Header -->
-            <div class="text-center max-w-3xl mx-auto mb-10 space-y-3">
-                <span class="inline-block text-xs font-extrabold tracking-wider text-gold-dark uppercase bg-gold-pale px-3.5 py-1.5 rounded-full border border-gold/25">المهام الدستورية تحت قبة البرلمان</span>
-                <h2 class="text-3xl sm:text-4xl font-black text-navy">الدور الرقابي والتشريعي</h2>
-                <div class="gold-divider w-24 mx-auto my-3"></div>
-            </div>
-
-            <!-- Interactive Tab Switcher -->
-            <div class="flex justify-center mb-12">
-                <div class="inline-flex p-1.5 bg-slate-100 rounded-2xl border border-slate-200/80 shadow-inner">
-                    <button id="tab-btn-oversight" type="button" onclick="switchRoleTab('oversight')" class="px-5 sm:px-8 py-3 rounded-xl text-sm sm:text-base font-bold transition-all duration-200 bg-navy text-white shadow-md">
-                        الدور الرقابي (لجنة النزاهة)
-                    </button>
-                    <button id="tab-btn-legislative" type="button" onclick="switchRoleTab('legislative')" class="px-5 sm:px-8 py-3 rounded-xl text-sm sm:text-base font-bold transition-all duration-200 text-slate-600 hover:text-navy">
-                        الدور التشريعي الموثّق
-                    </button>
-                </div>
-            </div>
-
-            <!-- Tab 1: Oversight Role (Active by default) -->
-            <div id="tab-panel-oversight" class="fade-in grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
-                
-                <!-- Card 1 -->
-                <div class="bg-surface rounded-2xl p-7 border border-slate-200/80 hover:border-gold/60 hover:shadow-executive transition-all duration-300 group">
-                    <div class="w-14 h-14 rounded-2xl bg-navy text-gold flex items-center justify-center mb-6 group-hover:scale-105 transition-transform">
-                        <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
-                        </svg>
-                    </div>
-                    <h3 class="text-xl font-extrabold text-navy mb-3">الرقابة على الأداء المؤسسي</h3>
-                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
-                        متابعة ملفات النزاهة والرقابة المباشرة على أداء المؤسسات والدوائر الخدمية في محافظة نينوى لضمان جودة الخدمات وسلامة الإجراءات.
-                    </p>
-                </div>
-
-                <!-- Card 2 -->
-                <div class="bg-surface rounded-2xl p-7 border border-slate-200/80 hover:border-gold/60 hover:shadow-executive transition-all duration-300 group">
-                    <div class="w-14 h-14 rounded-2xl bg-navy text-gold flex items-center justify-center mb-6 group-hover:scale-105 transition-transform">
-                        <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
-                        </svg>
-                    </div>
-                    <h3 class="text-xl font-extrabold text-navy mb-3">حماية المال العام ومعالجة الشكاوى</h3>
-                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
-                        تلقي بلاغات المواطنين بخصوص التلكؤ الإداري أو التجاوز على المال العام، وتدقيقها وإحالتها أصولياً إلى الجهات الرقابية المختصة.
-                    </p>
-                </div>
-
-                <!-- Card 3 -->
-                <div class="bg-surface rounded-2xl p-7 border border-slate-200/80 hover:border-gold/60 hover:shadow-executive transition-all duration-300 group">
-                    <div class="w-14 h-14 rounded-2xl bg-navy text-gold flex items-center justify-center mb-6 group-hover:scale-105 transition-transform">
-                        <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/>
-                        </svg>
-                    </div>
-                    <h3 class="text-xl font-extrabold text-navy mb-3">متابعة مشاريع الإعمار والخدمات</h3>
-                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
-                        التدقيق في تخصيصات ومشاريع البنية التحتية الأساسية في نينوى وسهلها لضمان وصولها لمستحقيها دون هدر أو تأخير.
-                    </p>
-                </div>
-
-            </div>
-
-            <!-- Tab 2: Documented Legislative Role (Hidden by default) -->
-            <div id="tab-panel-legislative" class="hidden fade-in grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 max-w-5xl mx-auto">
-                
-                <!-- Law Card 1 -->
-                <div class="bg-surface rounded-2xl p-7 border border-slate-200/80 hover:border-gold/60 shadow-sm hover:shadow-executive transition-all">
-                    <div class="flex items-center justify-between gap-4 mb-5">
-                        <div class="w-12 h-12 rounded-xl bg-navy text-gold flex items-center justify-center">
-                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
-                            </svg>
-                        </div>
-                        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-extrabold bg-emerald-50 text-emerald-700 border border-emerald-200">
-                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>
-                            تمت المصادقة
-                        </span>
-                    </div>
-                    <h3 class="text-xl font-extrabold text-navy mb-3">قانون الناجيات الأيزيديات</h3>
-                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
-                        المشاركة الفاعلة في القراءتين الأولى والثانية والمصادقة على القانون لإنصاف الضحايا من المكونات المتضررة وتعويضهم وتأهيلهم اجتماعياً ومادياً.
-                    </p>
-                </div>
-
-                <!-- Law Card 2 -->
-                <div class="bg-surface rounded-2xl p-7 border border-slate-200/80 hover:border-gold/60 shadow-sm hover:shadow-executive transition-all">
-                    <div class="flex items-center justify-between gap-4 mb-5">
-                        <div class="w-12 h-12 rounded-xl bg-navy text-gold flex items-center justify-center">
-                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3"/>
-                            </svg>
-                        </div>
-                        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-extrabold bg-emerald-50 text-emerald-700 border border-emerald-200">
-                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>
-                            تمت المصادقة
-                        </span>
-                    </div>
-                    <h3 class="text-xl font-extrabold text-navy mb-3">قانون حقوق شهداء جريمة القاعدة الجوية (سبايكر)</h3>
-                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
-                        العمل التشريعي ضمن لجنة الشهداء والضحايا والمصادقة على القانون لضمان الحقوق القانونية والمادية لذوي الشهداء وتكريم تضحياتهم.
-                    </p>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- =================================================================== -->
-    <!-- 6. ACHIEVEMENTS & FIELD ACTIVITIES SHOWCASE                         -->
-    <!-- =================================================================== -->
-    <section id="achievements" class="py-20 sm:py-24 px-4 sm:px-6 lg:px-8">
-        <div class="max-w-7xl mx-auto">
-            
-            <!-- Section Header -->
-            <div class="text-center max-w-3xl mx-auto mb-10 space-y-3">
-                <span class="inline-block text-xs font-extrabold tracking-wider text-gold-dark uppercase bg-gold-pale px-3.5 py-1.5 rounded-full border border-gold/25">المتابعة الميدانية والوثائق</span>
-                <h2 class="text-3xl sm:text-4xl font-black text-navy">سجل الإنجازات والنشاط الميداني</h2>
-                <div class="gold-divider w-24 mx-auto my-3"></div>
-                <p class="text-slate-600 text-sm sm:text-base">
-                    نماذج مصنّفة لملفات المتابعة والنشاط الميداني، مع قابلية التحديث المستمر وإرفاق الكتب الرسمية والصور الميدانية.
-                </p>
-            </div>
-
-            <!-- Interactive Category Filter Buttons -->
-            <div id="achievement-filters" class="flex flex-wrap items-center justify-center gap-2.5 mb-12">
-                <button type="button" data-filter="all" class="filter-btn active px-4 py-2.5 rounded-xl text-sm font-bold bg-navy text-white shadow-sm transition-all">الكل</button>
-                <button type="button" data-filter="الخدمات والبنية التحتية" class="filter-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:border-gold hover:text-navy transition-all">الخدمات والبنية التحتية</button>
-                <button type="button" data-filter="الرقابة والنزاهة" class="filter-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:border-gold hover:text-navy transition-all">الرقابة والنزاهة</button>
-                <button type="button" data-filter="ملفات المواطنين والتعويضات" class="filter-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:border-gold hover:text-navy transition-all">ملفات المواطنين والتعويضات</button>
-                <button type="button" data-filter="التواصل الميداني" class="filter-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:border-gold hover:text-navy transition-all">التواصل الميداني</button>
-            </div>
-
-            <!-- Achievements Grid (Rendered via JS for clean filtering & modal binding) -->
-            <div id="achievements-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
-                <!-- Populated dynamically by JavaScript -->
-            </div>
-
-        </div>
-    </section>
-
-    <!-- =================================================================== -->
-    <!-- 7. CITIZENS' APPEALS & INTEGRITY REPORTS PORTAL (WHATSAPP)          -->
-    <!-- =================================================================== -->
-    <section id="appeals" class="py-20 sm:py-24 bg-navy relative overflow-hidden px-4 sm:px-6 lg:px-8">
-        <div class="lattice-overlay absolute inset-0 pointer-events-none opacity-60"></div>
-
-        <div class="max-w-4xl mx-auto relative z-10">
-            
-            <!-- Section Header -->
-            <div class="text-center mb-10 space-y-3">
-                <span class="inline-flex items-center gap-2 text-xs font-extrabold text-gold-light bg-white/10 border border-gold/30 px-4 py-1.5 rounded-full">
-                    <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
-                    </svg>
-                    خدمة إلكترونية مباشرة للمواطنين
-                </span>
-                <h2 class="text-3xl sm:text-4xl font-black text-white">بوابة مناشدات المواطنين والبلاغات</h2>
-                <p class="text-slate-300 text-sm sm:text-base max-w-2xl mx-auto">
-                    أرسل مناشدتك الخدمية أو بلاغك الرقابي بشكل منظم ومباشر إلى سكرتارية مكتب النائب عبر واتساب لضمان سرعة المتابعة.
-                </p>
-            </div>
-
-            <!-- Main Portal Card -->
-            <div class="bg-white rounded-3xl shadow-2xl overflow-hidden border border-gold/25">
-                
-                <!-- Confidentiality Banner + Collapsible Presenter WhatsApp Config -->
-                <div class="bg-gold-pale border-b border-gold/25 px-6 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                    <div class="flex items-center gap-2.5 text-navy text-xs sm:text-sm font-bold">
-                        <svg class="w-5 h-5 text-gold-dark shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
-                        </svg>
-                        <span>تُعامل جميع المناشدات والبلاغات الرقابية بسرية تامة وتُحال مباشرة إلى سكرتارية المكتب.</span>
-                    </div>
-
-                    <!-- Subtle Toggle for Presenter WhatsApp Number Setup -->
-                    <button id="toggle-wa-config" type="button" class="inline-flex items-center gap-1.5 text-xs font-bold text-slate-600 hover:text-navy bg-white px-3 py-1.5 rounded-lg border border-slate-200 shrink-0 self-start sm:self-auto transition-colors">
-                        <svg class="w-3.5 h-3.5 text-gold-dark" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/>
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
-                        </svg>
-                        <span>إعداد رقم واتساب المكتب للتجربة</span>
-                    </button>
-                </div>
-
-                <!-- Collapsible WhatsApp Config Bar -->
-                <div id="wa-config-panel" class="hidden bg-slate-50 border-b border-slate-200 px-6 py-4">
-                    <div class="flex flex-col sm:flex-row items-start sm:items-center gap-3">
-                        <label for="office-wa-number" class="text-xs font-bold text-navy whitespace-nowrap">رقم واتساب الاستلام (بصيغة دولية):</label>
-                        <div class="flex items-center gap-2 w-full sm:w-auto flex-1">
-                            <input id="office-wa-number" type="text" dir="ltr" value="9647700000000" placeholder="9647701234567" class="w-full sm:w-56 px-3 py-2 text-sm font-mono font-bold text-navy bg-white border border-slate-300 rounded-lg focus:outline-none focus:border-gold">
-                            <button id="save-wa-number-btn" type="button" class="px-4 py-2 bg-navy hover:bg-navy-light text-white text-xs font-bold rounded-lg transition-colors whitespace-nowrap">حفظ الرقم</button>
-                        </div>
-                        <span class="text-[11px] text-slate-500">أدخل رقمك أو رقم مدير المكتب (يبدأ بـ 964 بدون +) لتجربة الإرسال فوراً.</span>
-                    </div>
-                </div>
-
-                <!-- Interactive Appeal Form -->
-                <form id="appeal-form" class="p-6 sm:p-8 lg:p-10 space-y-6" novalidate>
-                    
-                    <!-- Row 1: Name & Phone -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-                        <div>
-                            <label for="citizen-name" class="block text-sm font-bold text-navy mb-2">الاسم الكامل <span class="text-red-500">*</span></label>
-                            <input id="citizen-name" type="text" placeholder="الاسم الثلاثي للمواطن" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-800 focus:outline-none focus:border-gold focus:ring-2 focus:ring-gold/20 transition-all">
-                            <p id="err-name" class="hidden text-xs font-semibold text-red-600 mt-1.5">يرجى إدخال الاسم الكامل.</p>
-                        </div>
-
-                        <div>
-                            <label for="citizen-phone" class="block text-sm font-bold text-navy mb-2">رقم الهاتف <span class="text-red-500">*</span></label>
-                            <input id="citizen-phone" type="tel" dir="ltr" placeholder="0770xxxxxxx" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-800 text-right focus:outline-none focus:border-gold focus:ring-2 focus:ring-gold/20 transition-all">
-                            <p id="err-phone" class="hidden text-xs font-semibold text-red-600 mt-1.5">يرجى إدخال رقم هاتف عراقي صحيح.</p>
-                        </div>
-                    </div>
-
-                    <!-- Row 2: Area Dropdown -->
-                    <div>
-                        <label for="citizen-area" class="block text-sm font-bold text-navy mb-2">المنطقة / القضاء <span class="text-red-500">*</span></label>
-                        <select id="citizen-area" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-800 bg-white focus:outline-none focus:border-gold focus:ring-2 focus:ring-gold/20 transition-all">
-                            <option value="">— اختر المنطقة أو القضاء —</option>
-                            <option value="الموصل - الجانب الأيسر">الموصل - الجانب الأيسر</option>
-                            <option value="الموصل - الجانب الأيمن">الموصل - الجانب الأيمن</option>
-                            <option value="برطلة">برطلة</option>
-                            <option value="بعشيقة">بعشيقة</option>
-                            <option value="الحمدانية">الحمدانية</option>
-                            <option value="تلكيف">تلكيف</option>
-                            <option value="مناطق سهل نينوى الأخرى">مناطق سهل نينوى الأخرى</option>
-                            <option value="سنجار">سنجار</option>
-                            <option value="تلعفر">تلعفر</option>
-                            <option value="مناطق أخرى في نينوى">مناطق أخرى في نينوى</option>
-                        </select>
-                        <p id="err-area" class="hidden text-xs font-semibold text-red-600 mt-1.5">يرجى اختيار المنطقة أو القضاء.</p>
-                    </div>
-
-                    <!-- Row 3: Interactive Visual Selectable Request Type Cards -->
-                    <div>
-                        <label class="block text-sm font-bold text-navy mb-3">تصنيف الطلب <span class="text-red-500">*</span></label>
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
-                            
-                            <label class="cursor-pointer">
-                                <input type="radio" name="appealType" value="مناشدة خدمية أو إنسانية" class="appeal-radio hidden" checked>
-                                <div class="appeal-card flex items-center justify-between p-4 rounded-xl border-2 border-slate-200 hover:border-gold/60 transition-all">
-                                    <span class="text-sm font-bold text-navy">مناشدة خدمية أو إنسانية</span>
-                                    <span class="radio-indicator w-5 h-5 rounded-full border-2 border-slate-300 flex items-center justify-center shrink-0"></span>
-                                </div>
-                            </label>
-
-                            <label class="cursor-pointer">
-                                <input type="radio" name="appealType" value="بلاغ رقابي / شكوى إدارية (لجنة النزاهة)" class="appeal-radio hidden">
-                                <div class="appeal-card flex items-center justify-between p-4 rounded-xl border-2 border-slate-200 hover:border-gold/60 transition-all">
-                                    <span class="text-sm font-bold text-navy">بلاغ رقابي / شكوى إدارية (لجنة النزاهة)</span>
-                                    <span class="radio-indicator w-5 h-5 rounded-full border-2 border-slate-300 flex items-center justify-center shrink-0"></span>
-                                </div>
-                            </label>
-
-                            <label class="cursor-pointer">
-                                <input type="radio" name="appealType" value="متابعة معاملة رسمية أو تعويضات" class="appeal-radio hidden">
-                                <div class="appeal-card flex items-center justify-between p-4 rounded-xl border-2 border-slate-200 hover:border-gold/60 transition-all">
-                                    <span class="text-sm font-bold text-navy">متابعة معاملة رسمية أو تعويضات</span>
-                                    <span class="radio-indicator w-5 h-5 rounded-full border-2 border-slate-300 flex items-center justify-center shrink-0"></span>
-                                </div>
-                            </label>
-
-                            <label class="cursor-pointer">
-                                <input type="radio" name="appealType" value="طلب لقاء في مكتب النائب" class="appeal-radio hidden">
-                                <div class="appeal-card flex items-center justify-between p-4 rounded-xl border-2 border-slate-200 hover:border-gold/60 transition-all">
-                                    <span class="text-sm font-bold text-navy">طلب لقاء في مكتب النائب</span>
-                                    <span class="radio-indicator w-5 h-5 rounded-full border-2 border-slate-300 flex items-center justify-center shrink-0"></span>
-                                </div>
-                            </label>
-
-                        </div>
-                    </div>
-
-                    <!-- Row 4: Short Subject -->
-                    <div>
-                        <label for="appeal-subject" class="block text-sm font-bold text-navy mb-2">عنوان مختصر للطلب <span class="text-red-500">*</span></label>
-                        <input id="appeal-subject" type="text" placeholder="مثال: متابعة معاملة تعويضات / شكوى حول مشروع خدمي" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-800 focus:outline-none focus:border-gold focus:ring-2 focus:ring-gold/20 transition-all">
-                        <p id="err-subject" class="hidden text-xs font-semibold text-red-600 mt-1.5">يرجى كتابة عنوان مختصر للطلب.</p>
-                    </div>
-
-                    <!-- Row 5: Details Textarea -->
-                    <div>
-                        <label for="appeal-details" class="block text-sm font-bold text-navy mb-2">تفاصيل المناشدة أو البلاغ <span class="text-red-500">*</span></label>
-                        <textarea id="appeal-details" rows="4" placeholder="اشرح تفاصيل طلبك أو بلاغك بوضوح مع ذكر الدائرة المعنية إن وجدت..." class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-800 focus:outline-none focus:border-gold focus:ring-2 focus:ring-gold/20 transition-all resize-y"></textarea>
-                        <p id="err-details" class="hidden text-xs font-semibold text-red-600 mt-1.5">يرجى كتابة تفاصيل المناشدة (10 أحرف على الأقل).</p>
-                    </div>
-
-                    <!-- Row 6: Confirmation Checkbox -->
-                    <div>
-                        <label class="flex items-start gap-3 cursor-pointer">
-                            <input id="appeal-confirm" type="checkbox" class="mt-1 w-4 h-4 rounded border-slate-300 text-navy focus:ring-gold">
-                            <span class="text-sm font-semibold text-slate-700">أقرّ بصحة المعلومات المذكورة أعلاه لأغراض المتابعة الرسمية.</span>
-                        </label>
-                        <p id="err-confirm" class="hidden text-xs font-semibold text-red-600 mt-1.5">يرجى تأكيد صحة المعلومات قبل الإرسال.</p>
-                    </div>
-
-                    <!-- Submit Button -->
-                    <div class="pt-2">
-                        <button type="submit" class="w-full flex items-center justify-center gap-3 bg-navy hover:bg-navy-light text-white font-extrabold text-base py-4 px-6 rounded-xl shadow-lg hover:shadow-xl transition-all duration-200">
-                            <svg class="w-5 h-5 text-gold" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/>
-                            </svg>
-                            <span>تجهيز وإرسال المناشدة عبر واتساب المكتب</span>
-                        </button>
-                    </div>
-
-                </form>
-            </div>
-        </div>
-    </section>
-
-    <!-- =================================================================== -->
-    <!-- 8. CONTACT & OFFICES SECTION                                        -->
-    <!-- =================================================================== -->
-    <section id="contact" class="py-20 sm:py-24 px-4 sm:px-6 lg:px-8 bg-surface">
-        <div class="max-w-7xl mx-auto">
-            
-            <!-- Section Header -->
-            <div class="text-center max-w-3xl mx-auto mb-14 space-y-3">
-                <span class="inline-block text-xs font-extrabold tracking-wider text-gold-dark uppercase bg-gold-pale px-3.5 py-1.5 rounded-full border border-gold/25">مكاتب الاستقبال والقنوات الموثّقة</span>
-                <h2 class="text-3xl sm:text-4xl font-black text-navy">تواصل معنا</h2>
-                <div class="gold-divider w-24 mx-auto my-3"></div>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
-                
-                <!-- Card 1: Nineveh Office -->
-                <div class="bg-white rounded-2xl p-7 shadow-executive border border-slate-200/80 flex flex-col justify-between">
-                    <div>
-                        <div class="w-12 h-12 rounded-xl bg-gold-pale text-gold-dark flex items-center justify-center mb-5">
-                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
-                            </svg>
-                        </div>
-                        <h3 class="text-xl font-extrabold text-navy mb-2">مكتب محافظة نينوى</h3>
-                        <p class="text-slate-600 text-sm leading-relaxed mb-4">
-                            الموصل / سهل نينوى — استقبال المواطنين والوجهاء ومتابعة الطلبات الميدانية.
-                        </p>
-                    </div>
-                    <div class="pt-4 border-t border-slate-100 text-xs font-bold text-navy flex items-center gap-2">
-                        <svg class="w-4 h-4 text-gold-dark shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
-                        </svg>
-                        <span>الأحد إلى الخميس: 9:00 صباحاً – 2:00 ظهراً</span>
-                    </div>
-                </div>
-
-                <!-- Card 2: Parliamentary Office Baghdad -->
-                <div class="bg-white rounded-2xl p-7 shadow-executive border border-slate-200/80 flex flex-col justify-between">
-                    <div>
-                        <div class="w-12 h-12 rounded-xl bg-navy/5 text-navy flex items-center justify-center mb-5">
-                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M8 14v3m4-3v3m4-3v3M3 21h18M3 10h18M3 7l9-4 9 4M4 10h16v11H4V10z"/>
-                            </svg>
-                        </div>
-                        <h3 class="text-xl font-extrabold text-navy mb-2">المكتب البرلماني — بغداد</h3>
-                        <p class="text-slate-600 text-sm leading-relaxed mb-4">
-                            مجلس النواب العراقي — لجنة النزاهة النيابية، لمتابعة المخاطبات الوزارية والملفات التشريعية والرقابية.
-                        </p>
-                    </div>
-                    <div class="pt-4 border-t border-slate-100 text-xs font-bold text-slate-500">
-                        مبنى مجلس النواب العراقي — المنطقة الدولية
-                    </div>
-                </div>
-
-                <!-- Card 3: Official Channels -->
-                <div class="bg-white rounded-2xl p-7 shadow-executive border border-slate-200/80 flex flex-col justify-between">
-                    <div>
-                        <div class="w-12 h-12 rounded-xl bg-gold-pale text-gold-dark flex items-center justify-center mb-5">
-                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"/>
-                            </svg>
-                        </div>
-                        <h3 class="text-xl font-extrabold text-navy mb-2">القنوات الرسمية</h3>
-                        <p class="text-slate-600 text-sm leading-relaxed mb-5">
-                            تابع أحدث البيانات الرسمية، التغطيات الميدانية، وأخبار المتابعة النيابية عبر المنصات الموثّقة.
-                        </p>
-                    </div>
-                    <div class="flex flex-wrap gap-2.5">
-                        <a href="#appeals" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 text-xs font-bold transition-colors">
-                            <span>واتساب المكتب</span>
-                        </a>
-                        <a href="#home" onclick="showToast('يُربط هذا الزر بصفحة فيسبوك الرسمية للنائب')" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-blue-50 hover:bg-blue-100 text-blue-800 text-xs font-bold transition-colors">
-                            <span>فيسبوك الرسمي</span>
-                        </a>
-                        <a href="#home" onclick="showToast('يُربط هذا الزر بقناة تيليجرام الرسمية للمكتب')" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-sky-50 hover:bg-sky-100 text-sky-800 text-xs font-bold transition-colors">
-                            <span>تيليجرام</span>
-                        </a>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- =================================================================== -->
-    <!-- FOOTER                                                              -->
-    <!-- =================================================================== -->
-    <footer class="bg-navy-dark text-slate-300 border-t border-gold/25">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-            <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-white/10">
-                <div class="flex items-center gap-3">
-                    <div class="w-10 h-10 rounded-xl bg-navy border border-gold/40 flex items-center justify-center">
-                        <svg class="w-5 h-5 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                            <path d="M12 3v18M5 7h14M3 14l2-7 2 7a2 2 0 0 1-4 0ZM17 14l2-7 2 7a2 2 0 0 1-4 0ZM8 21h8"/>
-                        </svg>
-                    </div>
-                    <div>
-                        <p class="text-white font-extrabold text-base">النائب قصي عباس محمد حسين</p>
-                        <p class="text-xs text-gold-light">عضو مجلس النواب العراقي — لجنة النزاهة النيابية</p>
-                    </div>
-                </div>
-
-                <div class="flex flex-wrap justify-center gap-5 text-xs sm:text-sm font-semibold">
-                    <a href="#home" class="hover:text-gold-light transition-colors">الرئيسية</a>
-                    <a href="#biography" class="hover:text-gold-light transition-colors">السيرة الذاتية</a>
-                    <a href="#roles" class="hover:text-gold-light transition-colors">الدور الرقابي</a>
-                    <a href="#achievements" class="hover:text-gold-light transition-colors">الإنجازات</a>
-                    <a href="#appeals" class="hover:text-gold-light transition-colors">بوابة المناشدات</a>
-                </div>
-            </div>
-
-            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
-                <p>© 2026 المكتب الإعلامي للنائب قصي عباس محمد حسين. جميع الحقوق محفوظة.</p>
-                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/5 border border-gold/25 text-gold-light font-semibold">
-                    نموذج عرض تفاعلي قابل للتخصيص الكامل بإدارة المكتب الإعلامي
-                </span>
-            </div>
-        </div>
-    </footer>
-
-    <!-- =================================================================== -->
-    <!-- MODAL 1: ACHIEVEMENT DETAILS MODAL                                  -->
-    <!-- =================================================================== -->
-    <div id="achievement-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-navy-dark/75 backdrop-blur-sm">
-        <div class="bg-white rounded-2xl max-w-xl w-full shadow-2xl overflow-hidden fade-in border border-gold/30">
-            <div class="bg-navy px-6 py-4 flex items-center justify-between">
-                <span id="modal-ach-category" class="text-xs font-extrabold text-gold-light bg-white/10 px-3 py-1 rounded-full"></span>
-                <button type="button" onclick="closeAchievementModal()" class="text-slate-300 hover:text-white p-1 rounded-lg">
-                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
-                    </svg>
-                </button>
-            </div>
-            <div class="p-6 space-y-4">
-                <div class="flex items-center gap-2 text-xs font-bold text-slate-500">
-                    <svg class="w-4 h-4 text-gold-dark" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
-                    </svg>
-                    <span id="modal-ach-location"></span>
-                </div>
-                <h3 id="modal-ach-title" class="text-xl font-extrabold text-navy leading-snug"></h3>
-                <p id="modal-ach-desc" class="text-slate-600 text-sm sm:text-base leading-relaxed"></p>
-                
-                <!-- Placeholder Tag for Official Document / Facebook Photo -->
-                <div class="bg-gold-pale/70 border border-dashed border-gold rounded-xl p-4 flex items-start gap-3">
-                    <svg class="w-5 h-5 text-gold-dark shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/>
-                    </svg>
-                    <div class="text-xs text-navy leading-relaxed">
-                        <strong class="block mb-0.5">مساحة مخصّصة للوثيقة أو الصورة الميدانية:</strong>
-                        يمكن إرفاق نسخة الكتاب الرسمي أو صور التغطية الميدانية مباشرة من صفحة المكتب على فيسبوك عند الإطلاق الفعلي.
-                    </div>
-                </div>
-            </div>
-            <div class="px-6 py-4 bg-slate-50 border-t border-slate-100 flex justify-end">
-                <button type="button" onclick="closeAchievementModal()" class="px-5 py-2.5 bg-navy hover:bg-navy-light text-white text-sm font-bold rounded-xl transition-colors">إغلاق</button>
-            </div>
-        </div>
+<body>
+
+  <!-- الشريط العلوي -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-badge">
+        <span class="gold-dot"></span>
+        <span>مجلس النواب العراقي — لجنة النزاهة النيابية | محافظة نينوى</span>
+      </div>
+      <div>الموقع الرسمي لمكتب النائب قصي عباس الشبكي</div>
     </div>
+  </div>
 
-    <!-- =================================================================== -->
-    <!-- MODAL 2: WHATSAPP APPEAL CONFIRMATION MODAL                         -->
-    <!-- =================================================================== -->
-    <div id="whatsapp-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-navy-dark/80 backdrop-blur-sm">
-        <div class="bg-white rounded-2xl max-w-lg w-full shadow-2xl overflow-hidden fade-in border border-gold/40">
-            <div class="bg-navy px-6 py-5 flex items-center justify-between border-b border-gold/30">
-                <div class="flex items-center gap-2.5">
-                    <span class="w-8 h-8 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
-                        </svg>
-                    </span>
-                    <div>
-                        <h3 class="text-base font-extrabold text-white">تم تجهيز المناشدة بنجاح</h3>
-                        <p class="text-xs text-gold-light">رقم المتابعة: <span id="tracking-code-display" class="font-mono font-bold"></span></p>
-                    </div>
-                </div>
-                <button type="button" onclick="closeWhatsAppModal()" class="text-slate-300 hover:text-white p-1">
-                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
-                    </svg>
-                </button>
-            </div>
-
-            <div class="p-6 space-y-4">
-                <p class="text-xs font-semibold text-slate-500">معاينة الرسالة الرسمية الجاهزة للإرسال إلى سكرتارية المكتب:</p>
-                <pre id="formatted-wa-preview" class="bg-slate-50 border border-slate-200 rounded-xl p-4 text-xs sm:text-sm text-navy font-cairo whitespace-pre-wrap leading-relaxed max-h-60 overflow-y-auto"></pre>
-
-                <div class="flex flex-col sm:flex-row gap-3 pt-2">
-                    <a id="wa-direct-link" href="#" target="_blank" rel="noopener noreferrer" class="flex-1 inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm py-3.5 px-4 rounded-xl shadow-md transition-colors">
-                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
-                        </svg>
-                        <span>إرسال مباشر عبر واتساب الآن</span>
-                    </a>
-                    <button type="button" onclick="copyFormattedMessage()" class="inline-flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 text-navy font-bold text-sm py-3.5 px-5 rounded-xl transition-colors">
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
-                        </svg>
-                        <span>نسخ نص المناشدة</span>
-                    </button>
-                </div>
-            </div>
+  <!-- القائمة العلوية -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <img src="./profile.jpg" alt="النائب قصي عباس الشبكي" class="brand-avatar" />
+        <div class="brand-text">
+          <h1>النائب قصي عباس الشبكي</h1>
+          <span>عضو مجلس النواب العراقي</span>
         </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">الرئيسية</a></li>
+        <li><a href="#about">السيرة الذاتية</a></li>
+        <li><a href="#parliament">لجنة النزاهة والتشريع</a></li>
+        <li><a href="#achievements">المنجزات</a></li>
+        <li><a href="#appeals">بوابة المناشدات</a></li>
+        <li><a href="#contact">التواصل</a></li>
+      </ul>
+
+      <a href="#appeals" class="btn btn-gold nav-cta-desktop">تقديم مناشدة للمكتب</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
     </div>
+  </header>
 
-    <!-- =================================================================== -->
-    <!-- TOAST NOTIFICATION                                                  -->
-    <!-- =================================================================== -->
-    <div id="toast" class="hidden fixed bottom-6 left-1/2 -translate-x-1/2 z-50 bg-navy text-white border border-gold/50 px-5 py-3 rounded-xl shadow-2xl text-sm font-bold flex items-center gap-2.5 fade-in">
-        <span class="w-2 h-2 rounded-full bg-gold"></span>
-        <span id="toast-message"></span>
+  <!-- الواجهة الرئيسية -->
+  <section class="hero" id="home">
+    <div class="container hero-wrapper">
+      <div class="hero-banner-card">
+        <img src="./cover.jpg" alt="الغلاف الرسمي للنائب قصي عباس الشبكي عضو مجلس النواب العراقي" class="hero-banner-img" />
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-text">
+          <span class="hero-pill">مجلس النواب العراقي • عضو لجنة النزاهة النيابية</span>
+          <h2>الموقع الرسمي للنائب قصي عباس محمد حسين (الشبكي)</h2>
+          <p>
+            تمثيلٌ نيابي متواصل منذ عام 2018 عن محافظة نينوى والمكون الشبكي، وعملٌ رقابي وميداني لحماية المال العام، وإنصاف المواطنين، ومتابعة الخدمات في الموصل وسهل نينوى.
+          </p>
+        </div>
+        <div class="hero-actions">
+          <a href="#appeals" class="btn btn-gold">تقديم مناشدة أو بلاغ رقابي</a>
+          <a href="#about" class="btn btn-outline-light">استعراض السيرة والمنجزات</a>
+        </div>
+      </div>
     </div>
+  </section>
 
-    <!-- =================================================================== -->
-    <!-- JAVASCRIPT: ALL INTERACTIONS & LOGIC                                -->
-    <!-- =================================================================== -->
-    <script>
-        /* -------------------------------------------------------------------
-           1. MOBILE NAVIGATION DRAWER
-        ------------------------------------------------------------------- */
-        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-        const mobileDrawer = document.getElementById('mobile-drawer');
-        const iconOpen = document.getElementById('menu-icon-open');
-        const iconClose = document.getElementById('menu-icon-close');
+  <!-- شريط الإحصائيات -->
+  <div class="container stats-section">
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-value">11,356</div>
+        <div class="stat-label">صوتاً انتخابياً من ثقة أهالي نينوى</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value">منذ 2018</div>
+        <div class="stat-label">عمل برلماني وميداني متواصل</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value">لجنة النزاهة</div>
+        <div class="stat-label">دور رقابي فعّال لحماية المال العام</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value">تشريعات محورية</div>
+        <div class="stat-label">مساهمة موثّقة في قوانين الشهداء والضحايا</div>
+      </div>
+    </div>
+  </div>
 
-        mobileMenuBtn.addEventListener('click', () => {
-            const isHidden = mobileDrawer.classList.toggle('hidden');
-            iconOpen.classList.toggle('hidden', !isHidden);
-            iconClose.classList.toggle('hidden', isHidden);
+  <!-- السيرة الذاتية -->
+  <section class="block" id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">البطاقة التعريفية الرسمية</span>
+        <h3>السيرة الذاتية والمسيرة البرلمانية</h3>
+        <p>نبذة رسمية عن المسار النيابي والتمثيل المجتمعي للنائب قصي عباس محمد حسين في مجلس النواب العراقي.</p>
+      </div>
+
+      <div class="bio-grid">
+        <div class="portrait-card">
+          <div class="portrait-frame">
+            <img src="./profile.jpg" alt="الصورة الرسمية للنائب قصي عباس الشبكي" />
+          </div>
+          <div class="portrait-caption">
+            <h4>النائب قصي عباس محمد حسين</h4>
+            <span>عضو لجنة النزاهة النيابية — نينوى</span>
+          </div>
+        </div>
+
+        <div class="bio-card">
+          <div class="bio-quote">
+            سياسي وبرلماني عراقي من أبناء محافظة نينوى (مواليد 1966)، حاصل على شهادة البكالوريوس. يمثّل المكون الشبكي وأهالي محافظة نينوى في مجلس النواب العراقي منذ عام 2018، حائزاً على ثقة جماهيرية متصاعدة بلغت 11,356 صوتاً. انتقل في مسيرته النيابية من الدفاع التشريعي عن حقوق الضحايا في لجنة الشهداء، إلى ممارسة الدور الرقابي المباشر بصفته عضواً في لجنة النزاهة النيابية.
+          </div>
+
+          <table class="info-table">
+            <tr>
+              <th>الاسم الكامل</th>
+              <td>قصي عباس محمد حسين (الشبكي)</td>
+            </tr>
+            <tr>
+              <th>المحافظة</th>
+              <td>نينوى</td>
+            </tr>
+            <tr>
+              <th>سنة الولادة</th>
+              <td>1966</td>
+            </tr>
+            <tr>
+              <th>التحصيل العلمي</th>
+              <td>شهادة البكالوريوس</td>
+            </tr>
+            <tr>
+              <th>العضوية النيابية الحالية</th>
+              <td>عضو لجنة النزاهة النيابية</td>
+            </tr>
+            <tr>
+              <th>العضوية النيابية السابقة</th>
+              <td>عضو لجنة الشهداء والضحايا (الدورة الرابعة 2018)</td>
+            </tr>
+            <tr>
+              <th>التمثيل والانتماء</th>
+              <td>المكون الشبكي — منظمة بدر</td>
+            </tr>
+            <tr>
+              <th>الرصيد الانتخابي</th>
+              <td>11,356 صوتاً</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- الدور الرقابي والتشريعي -->
+  <section class="block" id="parliament" style="background: #eef4f2; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">الأداء تحت قبة البرلمان</span>
+        <h3>الدور الرقابي والتشريعي</h3>
+        <p>العمل المتكامل بين الرقابة على أداء المؤسسات وحماية المال العام، والمساهمة في إقرار القوانين المنصفة للمواطنين.</p>
+      </div>
+
+      <div class="tabs-bar">
+        <button class="tab-btn active" data-tab="oversight">الدور الرقابي (لجنة النزاهة النيابية)</button>
+        <button class="tab-btn" data-tab="legislation">الدور التشريعي الموثّق</button>
+      </div>
+
+      <div class="tab-panel active" id="oversight">
+        <div class="role-card">
+          <span class="badge-status">عمل رقابي مستمر</span>
+          <h4>الرقابة على الدوائر الخدمية في نينوى</h4>
+          <p>متابعة أداء المؤسسات الحكومية والدوائر التنفيذية في الموصل وسهل نينوى لضمان جودة الخدمات وتبسيط إجراءات المواطنين.</p>
+        </div>
+        <div class="role-card">
+          <span class="badge-status">لجنة النزاهة النيابية</span>
+          <h4>مكافحة التلكؤ الإداري وحماية المال العام</h4>
+          <p>استقبال شكاوى وبلاغات المواطنين بشأن شبهات الفساد أو التلكؤ في المشاريع وإحالتها رسمياً إلى الجهات الرقابية المختصة.</p>
+        </div>
+        <div class="role-card">
+          <span class="badge-status">متابعة التخصيصات</span>
+          <h4>مراقبة مشاريع الإعمار والتنمية</h4>
+          <p>التدقيق والمتابعة الميدانية لمشاريع البنية التحتية والتخصيصات المالية لضمان وصولها العادل إلى جميع مناطق المحافظة.</p>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="legislation">
+        <div class="role-card">
+          <span class="badge-status">تمت القراءة والمصادقة</span>
+          <h4>قانون الناجيات الأيزيديات</h4>
+          <p>المشاركة الفاعلة في القراءتين الأولى والثانية والمصادقة على القانون لإنصاف الضحايا والناجيات وتعويضهم وتأهيلهم قانونياً ومعيشياً.</p>
+        </div>
+        <div class="role-card">
+          <span class="badge-status">تمت القراءة والمصادقة</span>
+          <h4>قانون حقوق شهداء جريمة سبايكر</h4>
+          <p>العمل ضمن الإطار التشريعي ولجنة الشهداء والضحايا للمصادقة على القانون وضمان الحقوق القانونية والمادية لذوي الشهداء.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- المنجزات والمحاور الميدانية -->
+  <section class="block" id="achievements">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">العمل الميداني والخدمي</span>
+        <h3>محاور المتابعة والمنجزات في نينوى</h3>
+        <p>تغطية لأبرز الملفات الخدمية والإدارية والمجتمعية التي يتابعها مكتب النائب لصالح أبناء المحافظة.</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">الكل</button>
+        <button class="filter-btn" data-filter="services">الخدمات والبنية التحتية</button>
+        <button class="filter-btn" data-filter="integrity">الرقابة والنزاهة</button>
+        <button class="filter-btn" data-filter="citizens">التعويضات والمواطنين</button>
+        <button class="filter-btn" data-filter="community">التواصل الميداني</button>
+      </div>
+
+      <div class="achievements-grid" id="achievementsGrid">
+        <article class="ach-card" data-category="services">
+          <span class="ach-cat">الخدمات والبنية التحتية</span>
+          <h4>متابعة مشاريع الطرق والماء والكهرباء</h4>
+          <p>مخاطبات وزارية وجولات ميدانية لتأهيل شبكات الخدمات الأساسية في مناطق سهل نينوى وأحياء مدينة الموصل.</p>
+          <div class="ach-meta">نطاق المتابعة: الموصل وسهل نينوى</div>
+        </article>
+
+        <article class="ach-card" data-category="integrity">
+          <span class="ach-cat">الرقابة والنزاهة</span>
+          <h4>معالجة معوقات الدوائر والمشاريع المتلكئة</h4>
+          <p>متابعة ملفات الإحالة والتنفيذ ضمن صلاحيات لجنة النزاهة النيابية لضمان الالتزام بالمواصفات والمدد الزمنية.</p>
+          <div class="ach-meta">جهة المتابعة: لجنة النزاهة النيابية</div>
+        </article>
+
+        <article class="ach-card" data-category="citizens">
+          <span class="ach-cat">التعويضات والمواطنين</span>
+          <h4>ملفات ذوي الشهداء والتعويضات والعقود</h4>
+          <p>تسهيل ومتابعة معاملات المتضررين وذوي الشهداء وملفات الموظفين والعقود لدى الوزارات والدوائر المعنية.</p>
+          <div class="ach-meta">نطاق المتابعة: الدوائر المركزية والمحلية</div>
+        </article>
+
+        <article class="ach-card" data-category="community">
+          <span class="ach-cat">التواصل الميداني</span>
+          <h4>لقاءات دورية مع الوجهاء والأهالي</h4>
+          <p>استقبال المواطنين وشيوخ العشائر والكفاءات والشباب في مكتب النائب للاستماع المباشر للمطالب ونقلها للجهات المختصة.</p>
+          <div class="ach-meta">نطاق المتابعة: مكاتب النائب في نينوى</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- بوابة المناشدات -->
+  <section class="block appeals-section" id="appeals">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">الخدمة الرقمية المباشرة</span>
+        <h3>بوابة مناشدات المواطنين والبلاغات الرقابية</h3>
+        <p>أرسل مناشدتك الخدمية أو بلاغك الرقابي مباشرة وبشكل منظم إلى مكتب النائب عبر واتساب مع رقم متابعة فوري.</p>
+      </div>
+
+      <div class="appeals-layout">
+        <div class="appeals-info">
+          <h4>آلية استقبال ومتابعة الطلبات</h4>
+          <p>صُمّمت هذه البوابة لتسهيل وصول صوت المواطن في محافظة نينوى مباشرة إلى سكرتارية مكتب النائب دون تعقيد، وبسرية تامة للبلاغات الرقابية.</p>
+          <ul class="appeals-steps">
+            <li>
+              <span class="step-num">1</span>
+              <span>اختر تصنيف الطلب (مناشدة خدمية، بلاغ للجنة النزاهة، متابعة معاملة، أو طلب لقاء).</span>
+            </li>
+            <li>
+              <span class="step-num">2</span>
+              <span>اكتب بياناتك ومنطقتك وتفاصيل الموضوع بوضوح واختصار.</span>
+            </li>
+            <li>
+              <span class="step-num">3</span>
+              <span>سيُصدر النظام رقم متابعة رسمي ويحول رسالتك مرتبة مباشرة إلى واتساب المكتب.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="appeals-form-card">
+          <form id="appealForm">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="fullName">الاسم الثلاثي</label>
+                <input type="text" id="fullName" placeholder="مثال: أحمد محمد علي" required />
+              </div>
+
+              <div class="form-group">
+                <label for="phone">رقم الهاتف</label>
+                <input type="tel" id="phone" placeholder="077XXXXXXXX" required />
+              </div>
+
+              <div class="form-group">
+                <label for="area">المنطقة / القضاء</label>
+                <select id="area" required>
+                  <option value="">اختر المنطقة...</option>
+                  <option value="مدينة الموصل">مدينة الموصل</option>
+                  <option value="سهل نينوى">سهل نينوى</option>
+                  <option value="برطلة">برطلة</option>
+                  <option value="بعشيقة وبحزاني">بعشيقة وبحزاني</option>
+                  <option value="الحمدانية">الحمدانية</option>
+                  <option value="تلكيف">تلكيف</option>
+                  <option value="مناطق أخرى في نينوى">مناطق أخرى في نينوى</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="category">نوع الطلب / البلاغ</label>
+                <select id="category" required>
+                  <option value="">اختر التصنيف...</option>
+                  <option value="مناشدة خدمية أو إنسانية">مناشدة خدمية أو إنسانية</option>
+                  <option value="بلاغ رقابي / شكوى إدارية (لجنة النزاهة)">بلاغ رقابي / شكوى إدارية (لجنة النزاهة)</option>
+                  <option value="متابعة معاملة رسمية أو تعويضات">متابعة معاملة رسمية أو تعويضات</option>
+                  <option value="طلب لقاء في مكتب النائب">طلب لقاء في مكتب النائب</option>
+                </select>
+              </div>
+
+              <div class="form-group full">
+                <label for="details">تفاصيل المناشدة أو البلاغ</label>
+                <textarea id="details" placeholder="اكتب تفاصيل طلبك بشكل واضح ومختصر..." required></textarea>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-emerald submit-btn">
+              إرسال الطلب الآن عبر واتساب المكتب
+            </button>
+
+            <div class="tracking-box" id="trackingBox"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- معلومات التواصل -->
+  <section class="block" id="contact">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">مكتب النائب</span>
+        <h3>معلومات التواصل والاستقبال</h3>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h4>عنوان المكتب</h4>
+          <p>محافظة نينوى — الموصل وسهل نينوى<br />(مكتب النائب قصي عباس الشبكي)</p>
+        </div>
+        <div class="contact-card">
+          <h4>أوقات استقبال المواطنين</h4>
+          <p>من الأحد إلى الخميس<br />الساعة 9:00 صباحاً — 2:00 ظهراً</p>
+        </div>
+        <div class="contact-card">
+          <h4>الواتساب الرسمي للمناشدات</h4>
+          <p dir="ltr" id="displayPhone" style="font-weight: 700; color: var(--emerald-800);">+964 770 123 4567</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- التذييل -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="./profile.jpg" alt="النائب قصي عباس الشبكي" />
+          <div>
+            <h4>المكتب الإعلامي للنائب قصي عباس محمد حسين</h4>
+            <span>عضو مجلس النواب العراقي — لجنة النزاهة النيابية</span>
+          </div>
+        </div>
+        <a href="#appeals" class="btn btn-gold">تقديم مناشدة</a>
+      </div>
+      <div class="footer-bottom">
+        © <span id="year"></span> جميع الحقوق محفوظة — المكتب الرسمي للنائب قصي عباس الشبكي
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    /* ============================================================
+       إعدادات الموقع السريعة — يمكنك تعديل رقم الواتساب هنا بسهولة من GitHub
+       اكتب الرقم بصيغة دولية بدون علامة + أو أصفار (مثال العراق: 9647701234567)
+       ============================================================ */
+    const SITE_CONFIG = {
+      whatsappNumber: "9647701234567",
+      displayPhoneText: "+964 770 123 4567"
+    };
+
+    // تحديث السنة ورقم الهاتف المعروض
+    document.getElementById("year").textContent = new Date().getFullYear();
+    document.getElementById("displayPhone").textContent = SITE_CONFIG.displayPhoneText;
+
+    // قائمة الهاتف المحمول
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+    menuToggle.addEventListener("click", () => {
+      navLinks.classList.toggle("open");
+    });
+    navLinks.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => navLinks.classList.remove("open"));
+    });
+
+    // تبويبات الدور الرقابي والتشريعي
+    const tabBtns = document.querySelectorAll(".tab-btn");
+    const tabPanels = document.querySelectorAll(".tab-panel");
+    tabBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        tabBtns.forEach((b) => b.classList.remove("active"));
+        tabPanels.forEach((p) => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById(btn.dataset.tab).classList.add("active");
+      });
+    });
+
+    // فلتر المنجزات
+    const filterBtns = document.querySelectorAll(".filter-btn");
+    const achCards = document.querySelectorAll(".ach-card");
+    filterBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        filterBtns.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        const filter = btn.dataset.filter;
+        achCards.forEach((card) => {
+          card.style.display = (filter === "all" || card.dataset.category === filter) ? "flex" : "none";
         });
+      });
+    });
 
-        document.querySelectorAll('.mobile-nav-link').forEach(link => {
-            link.addEventListener('click', () => {
-                mobileDrawer.classList.add('hidden');
-                iconOpen.classList.remove('hidden');
-                iconClose.classList.add('hidden');
-            });
-        });
+    // نموذج المناشدات والربط المباشر بواتساب
+    const appealForm = document.getElementById("appealForm");
+    const trackingBox = document.getElementById("trackingBox");
 
-        /* -------------------------------------------------------------------
-           2. LIVE DEMO PORTRAIT PHOTO UPLOADER
-        ------------------------------------------------------------------- */
-        const portraitInput = document.getElementById('portrait-upload-input');
-        const portraitImg = document.getElementById('mp-portrait-img');
-        const portraitPlaceholder = document.getElementById('mp-portrait-placeholder');
-        const uploadBtnText = document.getElementById('upload-btn-text');
+    appealForm.addEventListener("submit", function (e) {
+      e.preventDefault();
 
-        portraitInput.addEventListener('change', (e) => {
-            const file = e.target.files[0];
-            if (!file) return;
-            const reader = new FileReader();
-            reader.onload = (event) => {
-                portraitImg.src = event.target.result;
-                portraitImg.classList.remove('hidden');
-                portraitPlaceholder.classList.add('hidden');
-                uploadBtnText.textContent = 'تغيير الصورة الرسمية';
-                showToast('تم تحديث صورة المعاينة الرسمية بنجاح');
-            };
-            reader.readAsDataURL(file);
-        });
+      const fullName = document.getElementById("fullName").value.trim();
+      const phone = document.getElementById("phone").value.trim();
+      const area = document.getElementById("area").value;
+      const category = document.getElementById("category").value;
+      const details = document.getElementById("details").value.trim();
 
-        /* -------------------------------------------------------------------
-           3. ANIMATED STATS COUNTER (11,356)
-        ------------------------------------------------------------------- */
-        function animateCounters() {
-            const counters = document.querySelectorAll('.counter');
-            counters.forEach(counter => {
-                const target = +counter.getAttribute('data-target');
-                const duration = 1200;
-                const startTime = performance.now();
+      const randomCode = Math.floor(1000 + Math.random() * 9000);
+      const trackingId = `QA-${new Date().getFullYear()}-${randomCode}`;
 
-                function update(currentTime) {
-                    const elapsed = currentTime - startTime;
-                    const progress = Math.min(elapsed / duration, 1);
-                    const easeOut = 1 - Math.pow(1 - progress, 3);
-                    const currentVal = Math.floor(easeOut * target);
-                    counter.textContent = currentVal.toLocaleString('en-US');
-                    if (progress < 1) {
-                        requestAnimationFrame(update);
-                    } else {
-                        counter.textContent = target.toLocaleString('en-US');
-                    }
-                }
-                requestAnimationFrame(update);
-            });
-        }
-        window.addEventListener('load', animateCounters);
+      const message =
+        `السلام عليكم ورحمة الله وبركاته\n` +
+        `طلب وارد عبر الموقع الرسمي للنائب قصي عباس الشبكي\n` +
+        `────────────────────\n` +
+        `رقم المتابعة: ${trackingId}\n` +
+        `الاسم: ${fullName}\n` +
+        `الهاتف: ${phone}\n` +
+        `المنطقة: ${area}\n` +
+        `التصنيف: ${category}\n` +
+        `────────────────────\n` +
+        `التفاصيل:\n${details}`;
 
-        /* -------------------------------------------------------------------
-           4. ROLE TAB SWITCHER (OVERSIGHT vs LEGISLATIVE)
-        ------------------------------------------------------------------- */
-        function switchRoleTab(tab) {
-            const btnOversight = document.getElementById('tab-btn-oversight');
-            const btnLegislative = document.getElementById('tab-btn-legislative');
-            const panelOversight = document.getElementById('tab-panel-oversight');
-            const panelLegislative = document.getElementById('tab-panel-legislative');
+      trackingBox.style.display = "block";
+      trackingBox.innerHTML =
+        `تم تجهيز طلبك بنجاح. رقم المتابعة الخاص بك هو: <strong>${trackingId}</strong>.<br />جاري تحويلك الآن إلى واتساب المكتب لإتمام الإرسال...`;
 
-            if (tab === 'oversight') {
-                btnOversight.className = 'px-5 sm:px-8 py-3 rounded-xl text-sm sm:text-base font-bold transition-all duration-200 bg-navy text-white shadow-md';
-                btnLegislative.className = 'px-5 sm:px-8 py-3 rounded-xl text-sm sm:text-base font-bold transition-all duration-200 text-slate-600 hover:text-navy';
-                panelOversight.classList.remove('hidden');
-                panelLegislative.classList.add('hidden');
-            } else {
-                btnLegislative.className = 'px-5 sm:px-8 py-3 rounded-xl text-sm sm:text-base font-bold transition-all duration-200 bg-navy text-white shadow-md';
-                btnOversight.className = 'px-5 sm:px-8 py-3 rounded-xl text-sm sm:text-base font-bold transition-all duration-200 text-slate-600 hover:text-navy';
-                panelLegislative.classList.remove('hidden');
-                panelOversight.classList.add('hidden');
-            }
-        }
-
-        /* -------------------------------------------------------------------
-           5. ACHIEVEMENTS DATA, FILTERING & DETAIL MODAL
-        ------------------------------------------------------------------- */
-        const achievementsData = [
-            {
-                id: 1,
-                category: 'الخدمات والبنية التحتية',
-                location: 'سهل نينوى والموصل',
-                title: 'متابعة مشاريع الطرق والكهرباء والماء في سهل نينوى',
-                summary: 'مخاطبات وزيارات ميدانية للجهات التنفيذية لتسريع إنجاز مشاريع البنية التحتية الأساسية وتحسين واقع الخدمات في قرى ونواحي سهل نينوى.',
-                details: 'متابعة ميدانية ورسمية مستمرة مع مديريات البلدية والكهرباء والماء في محافظة نينوى لإدراج ومتابعة مشاريع إكساء الطرق، فك الاختناقات الكهربائية، وتحسين شبكات مياه الشرب في مناطق سهل نينوى والموصل.'
-            },
-            {
-                id: 2,
-                category: 'الرقابة والنزاهة',
-                location: 'بغداد / نينوى',
-                title: 'مخاطبات رقابية واستضافات برلمانية لمعالجة تلكؤ الدوائر',
-                summary: 'تفعيل الدور الرقابي ضمن لجنة النزاهة النيابية لمساءلة الجهات المقصرة ومعالجة المعوقات الإدارية التي تعيق معاملات المواطنين.',
-                details: 'إرسال مخاطبات رسمية وتوجيه أسئلة نيابية واستضافات ضمن إطار لجنة النزاهة النيابية لمتابعة ملفات التلكؤ الإداري في الدوائر الخدمية وضمان تطبيق القانون وحماية المال العام.'
-            },
-            {
-                id: 3,
-                category: 'ملفات المواطنين والتعويضات',
-                location: 'محافظة نينوى',
-                title: 'متابعة معاملات ذوي الشهداء والمتضررين والعقود الوظيفية',
-                summary: 'متابعة مستمرة مع لجان التعويضات ومؤسسة الشهداء والوزارات المعنية لتسهيل صرف المستحقات وإنصاف شريحة العقود والأجراء.',
-                details: 'العمل المتواصل لمتابعة إنجاز معاملات تعويض المتضررين وذوي الشهداء، إضافة إلى تبني مطالب شرائح العقود والمحاضرين والخريجين أمام الجهات الاتحادية المختصة.'
-            },
-            {
-                id: 4,
-                category: 'التواصل الميداني',
-                location: 'برطلة وبعشيقة والموصل',
-                title: 'اللقاءات الدورية مع شيوخ العشائر والوجهاء والشباب',
-                summary: 'جولات ميدانية ولقاءات مفتوحة في مكاتب المحافظة للاستماع المباشر لهموم المواطنين ونقل مطالبهم إلى الجهات المعنية.',
-                details: 'تنظيم لقاءات دورية ومباشرة مع شيوخ العشائر ووجهاء المكون الشبكي وأهالي نينوى والشباب، للاستماع إلى التحديات اليومية والعمل على إيجاد حلول عملية وسريعة لها.'
-            },
-            {
-                id: 5,
-                category: 'الرقابة والنزاهة',
-                location: 'محافظة نينوى',
-                title: 'متابعة جودة تنفيذ المشاريع الخدمية وتخصيصات الإعمار',
-                summary: 'التدقيق الرقابي في نسب الإنجاز والمواصفات الفنية لمشاريع الإعمار الممولة من الموازنة لضمان عدم هدر المال العام.',
-                details: 'زيارات تفتيشية ومتابعة وثائقية للمشاريع الخدمية الممولة ضمن تخصيصات الإعمار وتنمية الأقاليم في محافظة نينوى للتأكد من مطابقتها للمواصفات الفنية والجداول الزمنية.'
-            },
-            {
-                id: 6,
-                category: 'ملفات المواطنين والتعويضات',
-                location: 'بغداد',
-                title: 'تسهيل إجراءات المواطنين أمام الوزارات والمؤسسات الاتحادية',
-                summary: 'تذليل العقبات الروتينية ومتابعة الطلبات الجماعية والفردية لأبناء المحافظة لدى الوزارات والدوائر المركزية في بغداد.',
-                details: 'تخصيص مسار متابعة مباشر عبر المكتب البرلماني في بغداد لتسهيل ترويج المعاملات العالقة لأهالي نينوى أمام الوزارات الاتحادية وضمان استجابة سريعة لطلباتهم.'
-            }
-        ];
-
-        const achievementsGrid = document.getElementById('achievements-grid');
-
-        function renderAchievements(filter = 'all') {
-            achievementsGrid.innerHTML = '';
-            const filtered = filter === 'all' 
-                ? achievementsData 
-                : achievementsData.filter(item => item.category === filter);
-
-            filtered.forEach(item => {
-                const card = document.createElement('article');
-                card.className = 'fade-in bg-white rounded-2xl p-6 shadow-executive border border-slate-200/80 hover:border-gold/60 transition-all duration-300 flex flex-col justify-between';
-                card.innerHTML = `
-                    <div>
-                        <div class="flex items-center justify-between gap-2 mb-4">
-                            <span class="text-[11px] font-extrabold text-gold-dark bg-gold-pale px-3 py-1 rounded-full border border-gold/25">${item.category}</span>
-                            <span class="inline-flex items-center gap-1 text-xs font-semibold text-slate-500">
-                                <svg class="w-3.5 h-3.5 text-gold-dark" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
-                                </svg>
-                                ${item.location}
-                            </span>
-                        </div>
-                        <h3 class="text-lg font-extrabold text-navy mb-2.5 leading-snug">${item.title}</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed mb-6">${item.summary}</p>
-                    </div>
-                    <div class="pt-4 border-t border-slate-100">
-                        <button type="button" onclick="openAchievementModal(${item.id})" class="inline-flex items-center gap-1.5 text-sm font-extrabold text-navy hover:text-gold-dark transition-colors">
-                            <span>عرض التفاصيل</span>
-                            <svg class="w-4 h-4 rotate-180" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
-                            </svg>
-                        </button>
-                    </div>
-                `;
-                achievementsGrid.appendChild(card);
-            });
-        }
-
-        // Initialize Achievements Grid
-        renderAchievements('all');
-
-        // Filter Button Click Listeners
-        document.querySelectorAll('.filter-btn').forEach(btn => {
-            btn.addEventListener('click', () => {
-                document.querySelectorAll('.filter-btn').forEach(b => {
-                    b.className = 'filter-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:border-gold hover:text-navy transition-all';
-                });
-                btn.className = 'filter-btn active px-4 py-2.5 rounded-xl text-sm font-bold bg-navy text-white shadow-sm transition-all';
-                renderAchievements(btn.getAttribute('data-filter'));
-            });
-        });
-
-        // Achievement Modal Controls
-        function openAchievementModal(id) {
-            const item = achievementsData.find(a => a.id === id);
-            if (!item) return;
-            document.getElementById('modal-ach-category').textContent = item.category;
-            document.getElementById('modal-ach-location').textContent = item.location;
-            document.getElementById('modal-ach-title').textContent = item.title;
-            document.getElementById('modal-ach-desc').textContent = item.details;
-            document.getElementById('achievement-modal').classList.remove('hidden');
-        }
-
-        function closeAchievementModal() {
-            document.getElementById('achievement-modal').classList.add('hidden');
-        }
-
-        /* -------------------------------------------------------------------
-           6. WHATSAPP PORTAL CONFIG, VALIDATION & SUBMISSION
-        ------------------------------------------------------------------- */
-        let targetWhatsAppNumber = '9647700000000';
-        let latestFormattedMessage = '';
-
-        const toggleWaConfigBtn = document.getElementById('toggle-wa-config');
-        const waConfigPanel = document.getElementById('wa-config-panel');
-        const officeWaInput = document.getElementById('office-wa-number');
-        const saveWaBtn = document.getElementById('save-wa-number-btn');
-
-        toggleWaConfigBtn.addEventListener('click', () => {
-            waConfigPanel.classList.toggle('hidden');
-        });
-
-        saveWaBtn.addEventListener('click', () => {
-            const cleaned = officeWaInput.value.replace(/\D/g, '');
-            if (cleaned.length < 10) {
-                showToast('يرجى إدخال رقم واتساب دولي صحيح (مثال: 9647701234567)');
-                return;
-            }
-            targetWhatsAppNumber = cleaned;
-            officeWaInput.value = cleaned;
-            waConfigPanel.classList.add('hidden');
-            showToast('تم حفظ رقم واتساب المكتب للتجربة بنجاح');
-        });
-
-        // Form Submission & Validation
-        const appealForm = document.getElementById('appeal-form');
-
-        appealForm.addEventListener('submit', (e) => {
-            e.preventDefault();
-
-            const name = document.getElementById('citizen-name').value.trim();
-            const phone = document.getElementById('citizen-phone').value.trim();
-            const area = document.getElementById('citizen-area').value;
-            const appealType = document.querySelector('input[name="appealType"]:checked').value;
-            const subject = document.getElementById('appeal-subject').value.trim();
-            const details = document.getElementById('appeal-details').value.trim();
-            const confirmed = document.getElementById('appeal-confirm').checked;
-
-            // Reset errors
-            ['err-name', 'err-phone', 'err-area', 'err-subject', 'err-details', 'err-confirm'].forEach(id => {
-                document.getElementById(id).classList.add('hidden');
-            });
-
-            let hasError = false;
-            if (name.length < 3) {
-                document.getElementById('err-name').classList.remove('hidden');
-                hasError = true;
-            }
-            if (phone.replace(/\D/g, '').length < 10) {
-                document.getElementById('err-phone').classList.remove('hidden');
-                hasError = true;
-            }
-            if (!area) {
-                document.getElementById('err-area').classList.remove('hidden');
-                hasError = true;
-            }
-            if (subject.length < 3) {
-                document.getElementById('err-subject').classList.remove('hidden');
-                hasError = true;
-            }
-            if (details.length < 10) {
-                document.getElementById('err-details').classList.remove('hidden');
-                hasError = true;
-            }
-            if (!confirmed) {
-                document.getElementById('err-confirm').classList.remove('hidden');
-                hasError = true;
-            }
-
-            if (hasError) {
-                showToast('يرجى استكمال الحقول المطلوبة بشكل صحيح');
-                return;
-            }
-
-            // Generate Tracking Reference Code & Timestamp
-            const randomDigits = Math.floor(1000 + Math.random() * 9000);
-            const trackingCode = `QA-2026-${randomDigits}`;
-            const now = new Date();
-            const timestamp = now.toLocaleString('ar-IQ', {
-                year: 'numeric',
-                month: '2-digit',
-                day: '2-digit',
-                hour: '2-digit',
-                minute: '2-digit'
-            });
-
-            // Build Formatted Arabic WhatsApp Message
-            latestFormattedMessage = 
-`السلام عليكم ورحمة الله وبركاته
-*مناشدة / بلاغ رسمي عبر الموقع الإلكتروني*
-مكتب النائب قصي عباس محمد حسين
-────────────────────
-• *رقم المتابعة:* ${trackingCode}
-• *التاريخ والوقت:* ${timestamp}
-• *تصنيف الطلب:* ${appealType}
-• *الاسم الكامل:* ${name}
-• *رقم الهاتف:* ${phone}
-• *المنطقة / القضاء:* ${area}
-• *عنوان الطلب:* ${subject}
-────────────────────
-*التفاصيل:*
-${details}`;
-
-            // Populate Confirmation Modal
-            document.getElementById('tracking-code-display').textContent = trackingCode;
-            document.getElementById('formatted-wa-preview').textContent = latestFormattedMessage;
-            
-            const encodedMsg = encodeURIComponent(latestFormattedMessage);
-            document.getElementById('wa-direct-link').href = `https://wa.me/${targetWhatsAppNumber}?text=${encodedMsg}`;
-
-            document.getElementById('whatsapp-modal').classList.remove('hidden');
-        });
-
-        function closeWhatsAppModal() {
-            document.getElementById('whatsapp-modal').classList.add('hidden');
-        }
-
-        /* -------------------------------------------------------------------
-           7. COPY TO CLIPBOARD & TOAST NOTIFICATION
-        ------------------------------------------------------------------- */
-        function copyFormattedMessage() {
-            try {
-                const textarea = document.createElement('textarea');
-                textarea.value = latestFormattedMessage;
-                textarea.style.position = 'fixed';
-                textarea.style.opacity = '0';
-                document.body.appendChild(textarea);
-                textarea.select();
-                document.execCommand('copy');
-                document.body.removeChild(textarea);
-                showToast('تم نسخ نص المناشدة بنجاح');
-            } catch (err) {
-                showToast('تعذّر النسخ التلقائي، يمكنك تحديد النص ونسخه يدوياً');
-            }
-        }
-
-        let toastTimer;
-        function showToast(message) {
-            const toast = document.getElementById('toast');
-            const toastMsg = document.getElementById('toast-message');
-            toastMsg.textContent = message;
-            toast.classList.remove('hidden');
-            clearTimeout(toastTimer);
-            toastTimer = setTimeout(() => {
-                toast.classList.add('hidden');
-            }, 3200);
-        }
-
-        // Close modals on backdrop click
-        ['achievement-modal', 'whatsapp-modal'].forEach(modalId => {
-            document.getElementById(modalId).addEventListener('click', (e) => {
-                if (e.target.id === modalId) {
-                    document.getElementById(modalId).classList.add('hidden');
-                }
-            });
-        });
-    </script>
+      const waUrl = `https://wa.me/${SITE_CONFIG.whatsappNumber}?text=${encodeURIComponent(message)}`;
+      window.open(waUrl, "_blank");
+    });
+  </script>
 </body>
 </html>
